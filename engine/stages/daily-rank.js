@@ -119,7 +119,6 @@ function rank(rows, tradingDate) {
   const excluded = {};
   for (const r of rows) {
     const why = eligible(r.features);
-    if (r.pendingBuyout) why.push('confirmed pending buyout');
     if (why.length) { for (const w of why) excluded[w] = (excluded[w] || 0) + 1; continue; }
     elig.push(r);
   }
@@ -147,7 +146,12 @@ function rank(rows, tradingDate) {
     return { r, cat, comp, drivers, score, coveragePct: r1(den) };
   });
   scored.sort((a, b) => b.score - a.score || a.r.symbol.localeCompare(b.r.symbol));
-  return { eligibleCount: elig.length, excluded, scored };
+  // Confirmed, pending buyout targets are removed AFTER scoring, so every other
+  // stock keeps its score and order and the next stock in line fills the spot.
+  const buyouts = scored.filter((x) => x.r.pendingBuyout).length;
+  if (buyouts) excluded['confirmed pending buyout'] = buyouts;
+  const kept = scored.filter((x) => !x.r.pendingBuyout);
+  return { eligibleCount: elig.length - buyouts, excluded, scored: kept };
 }
 
 // Published entry for one ranked stock.
