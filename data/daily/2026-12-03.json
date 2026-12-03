@@ -1,0 +1,2518 @@
+{
+ "product": "Gilded Signals Daily Top 20",
+ "tradingDate": "2026-12-03",
+ "methodologyVersion": "m2-shadow",
+ "dataCutoff": {
+  "pricesThroughSession": "2026-12-02",
+  "pricesThroughCloseEt": "16:00",
+  "pricesThroughCloseUtc": "2026-12-02T21:00:00.000Z",
+  "newsThrough": "2026-12-03T13:50:23.488Z"
+ },
+ "generatedAt": "2026-12-03T13:50:23.488Z",
+ "universeSize": 1478,
+ "eligibleCount": 501,
+ "excludedPendingBuyouts": [
+  {
+   "ticker": "INSM",
+   "company": "Insmed Incorporated",
+   "headline": "Sanofi to Acquire Insmed for $41 Billion",
+   "date": "2026-11-24",
+   "publishedAt": "2026-11-24T12:32:27Z",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/sanofi-to-buy-insmed-for-$41-bln-in-cash;-shares-gain-1036795131"
+  },
+  {
+   "ticker": "ZS",
+   "company": "Zscaler, Inc.",
+   "headline": "CrowdStrike to Acquire Zscaler in $43.9 Billion All-Stock Deal",
+   "date": "2026-11-23",
+   "publishedAt": "2026-11-23T12:31:43Z",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/dow-jones/202611232973/crowdstrike-to-buy-zscaler-in-439-billion-stock-swap-update"
+  },
+  {
+   "ticker": "LIND",
+   "company": "Lindblad Expeditions Holdings Inc.",
+   "headline": "Lindblad Expeditions Agrees to Be Acquired in All-Cash Deal",
+   "date": "2026-11-30",
+   "publishedAt": "2026-11-30T12:33:21Z",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/lindblad-expeditions-agrees-to-be-acquired-by-advance-in-all-cash-deal-ce7851dedc80f72c"
+  }
+ ],
+ "freeRanks": [
+  11,
+  20
+ ],
+ "sources": [
+  "Alpaca SIP daily bars (completed sessions only)",
+  "Alpaca news (Benzinga)",
+  "Alpaca most-active screeners",
+  "Alpaca options snapshots + contracts (when available)",
+  "Finnhub earnings calendar",
+  "Finnhub company profile"
+ ],
+ "disclosure": "Factual momentum research generated automatically from verified market data. Rankings describe recent price, volume and news activity; they are not recommendations to buy or sell and not personal trades.",
+ "entries": [
+  {
+   "rank": 1,
+   "ticker": "BB",
+   "company": "BlackBerry Limited",
+   "sector": "Technology",
+   "score": 90,
+   "coveragePct": 100,
+   "lastClose": 10.63,
+   "stats": {
+    "ret1": 5.88,
+    "ret5": 26.4,
+    "ret21": 32.54,
+    "rsi14": 67.1,
+    "rvol": 1.54,
+    "atrPct": 5.69,
+    "relStrength63": 43.12,
+    "pctFromHigh52": -21.78,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 24.6,
+     "componentScore": 98.3,
+     "weightPct": 25,
+     "text": "Up +26.4% over 5 sessions and +32.5% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.3,
+     "componentScore": 95.1,
+     "weightPct": 15,
+     "text": "Last session volume 1.54× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 12,
+     "componentScore": 79.8,
+     "weightPct": 15,
+     "text": "2 articles in the last 3 days (1.5× its prior pace)"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 67.1"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 9.3,
+     "componentScore": 93.4,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 43.1 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 4.8,
+     "componentScore": 96,
+     "weightPct": 5,
+     "text": "Prior-session call volume 8.23× put volume (unusual call activity)"
+    }
+   ],
+   "topDrivers": [
+    "Up +26.4% over 5 sessions and +32.5% over 21 sessions",
+    "Last session volume 1.54× its 20-day average",
+    "2 articles in the last 3 days (1.5× its prior pace)"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-03",
+     "publishedAt": "2026-12-03T12:32:23Z",
+     "source": "fiscal.ai",
+     "headline": "BlackBerry to Announce Fiscal Third Quarter 2027 Results on December 17, 2026",
+     "url": "https://www.morningstar.com/news/accesswire/1547211msn/blackberry-to-announce-fiscal-third-quarter-2027-results-on-december-17-2026"
+    },
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T12:32:22Z",
+     "source": "fiscal.ai",
+     "headline": "BlackBerry and Canadian Government Complete ASEAN Cybersecurity Training Week",
+     "url": "https://www.miragenews.com/malaysia-canada-advance-asean-cyber-workforce-1786893/"
+    }
+   ],
+   "news": {
+    "recentCount": 2,
+    "surge": 1.5,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 83983,
+    "putVolume": 10205,
+    "callPutRatio": 8.23,
+    "callVolToOI": 0.3,
+    "putVolToOI": 0.14,
+    "openInterestAvailable": true,
+    "unusual": "calls"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 2,
+   "ticker": "NTSK",
+   "company": "Netskope, Inc. Class A",
+   "sector": "Technology",
+   "score": 89.8,
+   "coveragePct": 100,
+   "lastClose": 28.32,
+   "stats": {
+    "ret1": 2.28,
+    "ret5": 10.93,
+    "ret21": 28.73,
+    "rsi14": 66.6,
+    "rvol": 2.04,
+    "atrPct": 6.81,
+    "relStrength63": 109.4,
+    "pctFromHigh52": -3.34,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 23.3,
+     "componentScore": 93.4,
+     "weightPct": 25,
+     "text": "Up +10.9% over 5 sessions and +28.7% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.7,
+     "componentScore": 98.1,
+     "weightPct": 15,
+     "text": "Last session volume 2.04× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 13.4,
+     "componentScore": 89.5,
+     "weightPct": 15,
+     "text": "3 articles in the last 3 days (1.58× its prior pace)"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 66.6"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 9.9,
+     "componentScore": 99.3,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 109.4 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 3.5,
+     "componentScore": 70.2,
+     "weightPct": 5,
+     "text": "Prior-session call volume 1.85× put volume"
+    }
+   ],
+   "topDrivers": [
+    "Up +10.9% over 5 sessions and +28.7% over 21 sessions",
+    "Last session volume 2.04× its 20-day average",
+    "3 articles in the last 3 days (1.58× its prior pace)"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T23:01:53Z",
+     "source": "fiscal.ai",
+     "headline": "Netskope Reports Q3 Fiscal 2027 Financial Results",
+     "url": "https://www.globenewswire.com/news-release/2026/12/02/3414327/0/en/netskope-announces-strong-third-quarter-fiscal-2027-financial-results.html"
+    },
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T19:01:51Z",
+     "source": "fiscal.ai",
+     "headline": "Netskope Announces General Availability of Netskope One SSE for AWS",
+     "url": "https://www.globenewswire.com/news-release/2026/12/02/3413937/0/en/netskope-expands-longtime-collaboration-with-aws-to-deliver-security-service-edge-across-aws-cloud-wan.html"
+    },
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T19:01:51Z",
+     "source": "fiscal.ai",
+     "headline": "Baird Maintains Buy Rating on Netskope",
+     "url": "https://www.moomoo.com/hans/news/post/1006440034/baird-maintains-netskope-ntskus-with-buy-rating-announces-target-price"
+    }
+   ],
+   "news": {
+    "recentCount": 3,
+    "surge": 1.58,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 5796,
+    "putVolume": 3130,
+    "callPutRatio": 1.85,
+    "callVolToOI": 0.12,
+    "putVolToOI": 0.25,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 3,
+   "ticker": "EL",
+   "company": "The Estee Lauder Companies Inc. Class A",
+   "sector": "Consumer products",
+   "score": 84.1,
+   "coveragePct": 100,
+   "lastClose": 117.72,
+   "stats": {
+    "ret1": 1.08,
+    "ret5": 8.87,
+    "ret21": 12.36,
+    "rsi14": 65.7,
+    "rvol": 1.11,
+    "atrPct": 3.5,
+    "relStrength63": 19.82,
+    "pctFromHigh52": -3.22,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 19.5,
+     "componentScore": 78.1,
+     "weightPct": 25,
+     "text": "Up +8.9% over 5 sessions and +12.4% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 14.7,
+     "componentScore": 98.2,
+     "weightPct": 15,
+     "text": "6 articles in the last 3 days (2× its prior pace)"
+    },
+    {
+     "factor": "relVolume",
+     "points": 12.3,
+     "componentScore": 81.8,
+     "weightPct": 15,
+     "text": "Last session volume 1.11× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 65.7"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 6.6,
+     "componentScore": 66.4,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 19.8 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 6,
+     "componentScore": 60,
+     "weightPct": 10,
+     "text": "1 catalyst-type headline"
+    },
+    {
+     "factor": "options",
+     "points": 5,
+     "componentScore": 100,
+     "weightPct": 5,
+     "text": "Prior-session call volume 21.86× put volume (unusual call activity)"
+    }
+   ],
+   "topDrivers": [
+    "Up +8.9% over 5 sessions and +12.4% over 21 sessions",
+    "6 articles in the last 3 days (2× its prior pace)",
+    "Last session volume 1.11× its 20-day average"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [
+     {
+      "type": "ma",
+      "label": "merger or acquisition",
+      "date": "2026-12-01",
+      "source": "fiscal.ai",
+      "headline": "EssilorLuxottica to Acquire Mazzucchelli 1849",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413377/0/en/essilorluxottica-completes-the-acquisition-of-mazzucchelli-and-invests-in-the-future-of-eyewear-materials.html"
+     }
+    ],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-12-03",
+     "publishedAt": "2026-12-03T13:02:23Z",
+     "source": "fiscal.ai",
+     "headline": "EssilorLuxottica Signs New Collective Bargaining Agreement in Italy",
+     "url": "https://www.milanofinanza.it/news/essilorluxottica-estende-la-settimana-corta-a-tutte-le-fabbriche-italiane-202612030949251063"
+    },
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T23:02:32Z",
+     "source": "fiscal.ai",
+     "headline": "Estee Lauder Companies Insider Sells Shares Worth $702,960",
+     "url": "https://www.marketscreener.com/news/estee-lauder-companies-insider-sold-shares-worth-702-960-according-to-a-recent-sec-filing-ce7851dcd181f120"
+    },
+    {
+     "date": "2026-12-01",
+     "publishedAt": "2026-12-01T21:01:36Z",
+     "source": "fiscal.ai",
+     "headline": "EssilorLuxottica to Acquire Mazzucchelli 1849",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3413377/0/en/essilorluxottica-completes-the-acquisition-of-mazzucchelli-and-invests-in-the-future-of-eyewear-materials.html"
+    }
+   ],
+   "news": {
+    "recentCount": 6,
+    "surge": 2,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 23451,
+    "putVolume": 1073,
+    "callPutRatio": 21.86,
+    "callVolToOI": 0.64,
+    "putVolToOI": 0.03,
+    "openInterestAvailable": true,
+    "unusual": "calls"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 4,
+   "ticker": "XMTR",
+   "company": "Xometry, Inc. Class A",
+   "sector": "Trading Companies & Distributors",
+   "score": 83.8,
+   "coveragePct": 95,
+   "lastClose": 115.91,
+   "stats": {
+    "ret1": -1.4,
+    "ret5": 11.75,
+    "ret21": 21.38,
+    "rsi14": 55.6,
+    "rvol": 1.3,
+    "atrPct": 6.88,
+    "relStrength63": 29.11,
+    "pctFromHigh52": -9.08,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 23.9,
+     "componentScore": 90.8,
+     "weightPct": 26.3,
+     "text": "Up +11.8% over 5 sessions and +21.4% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.3,
+     "componentScore": 90.3,
+     "weightPct": 15.8,
+     "text": "Last session volume 1.3× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 55.6"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "attention",
+     "points": 10.4,
+     "componentScore": 65.8,
+     "weightPct": 15.8,
+     "text": "1 article in the last 3 days (1.38× its prior pace)"
+    },
+    {
+     "factor": "relStrength",
+     "points": 8.9,
+     "componentScore": 84.2,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 29.1 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5.3,
+     "componentScore": 50,
+     "weightPct": 10.5,
+     "text": "No verified catalyst"
+    }
+   ],
+   "topDrivers": [
+    "Up +11.8% over 5 sessions and +21.4% over 21 sessions",
+    "Last session volume 1.3× its 20-day average",
+    "RSI(14) 55.6"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T14:31:54Z",
+     "source": "fiscal.ai",
+     "headline": "Xometry Reports Significant Growth in High-Value Manufacturing Work for Arizona Partners",
+     "url": "https://www.globenewswire.com/news-release/2026/12/02/3413979/0/en/arizona-manufacturers-in-xometry-s-partner-network-earn-over-50-more-as-certified-work-grows.html"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.38,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-02"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 5,
+   "ticker": "SEZL",
+   "company": "Sezzle Inc.",
+   "sector": "Financial Services",
+   "score": 83.4,
+   "coveragePct": 95,
+   "lastClose": 155.15,
+   "stats": {
+    "ret1": 3.49,
+    "ret5": 6.41,
+    "ret21": 20.91,
+    "rsi14": 59.1,
+    "rvol": 1.59,
+    "atrPct": 6.58,
+    "relStrength63": 31.13,
+    "pctFromHigh52": -20.72,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 22.2,
+     "componentScore": 84.4,
+     "weightPct": 26.3,
+     "text": "Up +6.4% over 5 sessions and +20.9% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 15.1,
+     "componentScore": 95.9,
+     "weightPct": 15.8,
+     "text": "Last session volume 1.59× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 59.1"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "attention",
+     "points": 9.6,
+     "componentScore": 60.6,
+     "weightPct": 15.8,
+     "text": "1 article in the last 3 days (1.29× its prior pace)"
+    },
+    {
+     "factor": "relStrength",
+     "points": 9.2,
+     "componentScore": 87.2,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 31.1 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 6.3,
+     "componentScore": 60,
+     "weightPct": 10.5,
+     "text": "1 catalyst-type headline"
+    }
+   ],
+   "topDrivers": [
+    "Up +6.4% over 5 sessions and +20.9% over 21 sessions",
+    "Last session volume 1.59× its 20-day average",
+    "RSI(14) 59.1"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [
+     {
+      "type": "upgrade",
+      "label": "analyst upgrade / price-target raise",
+      "date": "2026-12-03",
+      "source": "fiscal.ai",
+      "headline": "Jefferies Initiates Coverage of Sezzle Inc. with Buy Rating",
+      "url": "https://www.moomoo.com/hans/news/flash/1006533286/sezzle-inc-jefferies-initiates-coverage-with-buy-rating-price-target"
+     }
+    ],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-12-03",
+     "publishedAt": "2026-12-03T12:32:28Z",
+     "source": "fiscal.ai",
+     "headline": "Jefferies Initiates Coverage of Sezzle Inc. with Buy Rating",
+     "url": "https://www.moomoo.com/hans/news/flash/1006533286/sezzle-inc-jefferies-initiates-coverage-with-buy-rating-price-target"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.29,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-02"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 6,
+   "ticker": "NAVN",
+   "company": "Navan, Inc. Class A",
+   "sector": "Hotels, Restaurants & Leisure",
+   "score": 82.9,
+   "coveragePct": 95,
+   "lastClose": 29.66,
+   "stats": {
+    "ret1": 0.99,
+    "ret5": 12.26,
+    "ret21": 16.86,
+    "rsi14": 68.3,
+    "rvol": 1.42,
+    "atrPct": 4.78,
+    "relStrength63": 13.7,
+    "pctFromHigh52": -3.95,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 23.1,
+     "componentScore": 87.8,
+     "weightPct": 26.3,
+     "text": "Up +12.3% over 5 sessions and +16.9% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.7,
+     "componentScore": 93,
+     "weightPct": 15.8,
+     "text": "Last session volume 1.42× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 13,
+     "componentScore": 82.1,
+     "weightPct": 15.8,
+     "text": "2 articles in the last 3 days (1.6× its prior pace)"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 68.3"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "catalysts",
+     "points": 6.3,
+     "componentScore": 60,
+     "weightPct": 10.5,
+     "text": "earnings scheduled 2026-12-08 (amc)"
+    },
+    {
+     "factor": "relStrength",
+     "points": 4.8,
+     "componentScore": 45.1,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 13.7 points over 63 sessions"
+    }
+   ],
+   "topDrivers": [
+    "Up +12.3% over 5 sessions and +16.9% over 21 sessions",
+    "Last session volume 1.42× its 20-day average",
+    "2 articles in the last 3 days (1.6× its prior pace)"
+   ],
+   "catalysts": {
+    "confirmed": [
+     {
+      "type": "earnings",
+      "date": "2026-12-08",
+      "timing": "amc",
+      "source": "Finnhub earnings calendar"
+     }
+    ],
+    "reported": [],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-12-01",
+     "publishedAt": "2026-12-01T12:33:06Z",
+     "source": "fiscal.ai",
+     "headline": "Citigroup Adjusts Price Target on Navan to $37 From $28",
+     "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-navan-to-37-from-28-maintains-buy-rating-ce7851dfdd80f721"
+    },
+    {
+     "date": "2026-11-30",
+     "publishedAt": "2026-11-30T14:32:28Z",
+     "source": "fiscal.ai",
+     "headline": "Citigroup Maintains Navan in Top Software Favorites List",
+     "url": "https://www.finanzen.at/nachrichten/aktien/citi-kuert-neue-software-favoriten-diese-drei-aktien-stehen-ganz-oben-1036804604"
+    }
+   ],
+   "news": {
+    "recentCount": 2,
+    "surge": 1.6,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-02"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 7,
+   "ticker": "APPN",
+   "company": "Appian Corporation Class A",
+   "sector": "Technology",
+   "score": 82.5,
+   "coveragePct": 95,
+   "lastClose": 57.69,
+   "stats": {
+    "ret1": 4.38,
+    "ret5": 5.27,
+    "ret21": 18.34,
+    "rsi14": 65.5,
+    "rvol": 0.95,
+    "atrPct": 5.38,
+    "relStrength63": 48.06,
+    "pctFromHigh52": -0.36,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 21.2,
+     "componentScore": 80.7,
+     "weightPct": 26.3,
+     "text": "Up +5.3% over 5 sessions and +18.3% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 14.8,
+     "componentScore": 93.8,
+     "weightPct": 15.8,
+     "text": "3 articles in the last 3 days (2× its prior pace)"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 65.5"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relVolume",
+     "points": 10.2,
+     "componentScore": 64.7,
+     "weightPct": 15.8,
+     "text": "Last session volume 0.95× its 20-day average"
+    },
+    {
+     "factor": "relStrength",
+     "points": 10,
+     "componentScore": 94.9,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 48.1 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5.3,
+     "componentScore": 50,
+     "weightPct": 10.5,
+     "text": "No verified catalyst"
+    }
+   ],
+   "topDrivers": [
+    "Up +5.3% over 5 sessions and +18.3% over 21 sessions",
+    "3 articles in the last 3 days (2× its prior pace)",
+    "RSI(14) 65.5"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-01",
+     "publishedAt": "2026-12-01T23:02:02Z",
+     "source": "fiscal.ai",
+     "headline": "Appian Announces CFO Participation in Upcoming Investor Conferences",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3413430/0/en/appian-to-present-in-upcoming-investor-conferences.html"
+    },
+    {
+     "date": "2026-11-30",
+     "publishedAt": "2026-11-30T19:02:04Z",
+     "source": "fiscal.ai",
+     "headline": "Appian Hosts Appian Government 2026 Conference",
+     "url": "https://www.dvidshub.net/news/580372/transforming-legacy-systems-speed-need-cecom-asic-appian-government-2026"
+    },
+    {
+     "date": "2026-11-30",
+     "publishedAt": "2026-11-30T14:32:13Z",
+     "source": "fiscal.ai",
+     "headline": "Citigroup Adjusts Software Favorites List, Moving Appian to Fourth Place",
+     "url": "https://www.finanzen.at/nachrichten/aktien/citi-kuert-neue-software-favoriten-diese-drei-aktien-stehen-ganz-oben-1036804604"
+    }
+   ],
+   "news": {
+    "recentCount": 3,
+    "surge": 2,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-02"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 8,
+   "ticker": "BOX",
+   "company": "BOX, INC.",
+   "sector": "Technology",
+   "score": 82.5,
+   "coveragePct": 100,
+   "lastClose": 49.54,
+   "stats": {
+    "ret1": 8.47,
+    "ret5": 7.88,
+    "ret21": 14.57,
+    "rsi14": 72.6,
+    "rvol": 2.72,
+    "atrPct": 3.47,
+    "relStrength63": 46.66,
+    "pctFromHigh52": -2.49,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 19.9,
+     "componentScore": 79.7,
+     "weightPct": 25,
+     "text": "Up +7.9% over 5 sessions and +14.6% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.9,
+     "componentScore": 99.5,
+     "weightPct": 15,
+     "text": "Last session volume 2.72× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 11.5,
+     "componentScore": 76.4,
+     "weightPct": 15,
+     "text": "2 articles in the last 3 days (1.33× its prior pace)"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 9.5,
+     "componentScore": 94.7,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 46.7 points over 63 sessions"
+    },
+    {
+     "factor": "rsi",
+     "points": 7,
+     "componentScore": 70,
+     "weightPct": 10,
+     "text": "RSI(14) 72.6"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 4.7,
+     "componentScore": 93.8,
+     "weightPct": 5,
+     "text": "Prior-session call volume 3.29× put volume (unusual call activity)"
+    }
+   ],
+   "topDrivers": [
+    "Up +7.9% over 5 sessions and +14.6% over 21 sessions",
+    "Last session volume 2.72× its 20-day average",
+    "2 articles in the last 3 days (1.33× its prior pace)"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T19:02:36Z",
+     "source": "fiscal.ai",
+     "headline": "Analysts Adjust Price Targets for Box, Inc. Following Recent Developments",
+     "url": "https://www.marketscreener.com/news/box-becoming-a-strategic-choice-in-agentic-ai-workflows-morgan-stanley-says-ce7851dcdf80f524"
+    },
+    {
+     "date": "2026-12-01",
+     "publishedAt": "2026-12-01T23:02:28Z",
+     "source": "fiscal.ai",
+     "headline": "Box, Inc. Reports Fiscal Q3 2026 Financial Results",
+     "url": "https://www.marketscreener.com/news/earnings-flash-box-box-posts-fiscal-q3-adjusted-eps-0-44-vs-factset-est-of-0-39-ce7851dfd08af127"
+    }
+   ],
+   "news": {
+    "recentCount": 2,
+    "surge": 1.33,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 9533,
+    "putVolume": 2896,
+    "callPutRatio": 3.29,
+    "callVolToOI": 0.47,
+    "putVolToOI": 0.34,
+    "openInterestAvailable": true,
+    "unusual": "calls"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 9,
+   "ticker": "S",
+   "company": "SentinelOne, Inc.",
+   "sector": "Technology",
+   "score": 82.5,
+   "coveragePct": 100,
+   "lastClose": 25.63,
+   "stats": {
+    "ret1": -1.31,
+    "ret5": 6.79,
+    "ret21": 10.66,
+    "rsi14": 58.8,
+    "rvol": 1.15,
+    "atrPct": 5.51,
+    "relStrength63": 33.67,
+    "pctFromHigh52": -3.65,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 18.5,
+     "componentScore": 73.9,
+     "weightPct": 25,
+     "text": "Up +6.8% over 5 sessions and +10.7% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 12.8,
+     "componentScore": 85.3,
+     "weightPct": 15,
+     "text": "3 articles in the last 3 days (1.36× its prior pace)"
+    },
+    {
+     "factor": "relVolume",
+     "points": 12.5,
+     "componentScore": 83.4,
+     "weightPct": 15,
+     "text": "Last session volume 1.15× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 58.8"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 8.9,
+     "componentScore": 89.4,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 33.7 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 7,
+     "componentScore": 70,
+     "weightPct": 10,
+     "text": "earnings scheduled 2026-12-03 (amc); 1 catalyst-type headline"
+    },
+    {
+     "factor": "options",
+     "points": 2.8,
+     "componentScore": 56.2,
+     "weightPct": 5,
+     "text": "Prior-session call volume 1.19× put volume"
+    }
+   ],
+   "topDrivers": [
+    "Up +6.8% over 5 sessions and +10.7% over 21 sessions",
+    "3 articles in the last 3 days (1.36× its prior pace)",
+    "Last session volume 1.15× its 20-day average"
+   ],
+   "catalysts": {
+    "confirmed": [
+     {
+      "type": "earnings",
+      "date": "2026-12-03",
+      "timing": "amc",
+      "source": "Finnhub earnings calendar"
+     }
+    ],
+    "reported": [
+     {
+      "type": "upgrade",
+      "label": "analyst upgrade / price-target raise",
+      "date": "2026-11-30",
+      "source": "fiscal.ai",
+      "headline": "Jefferies Maintains Buy Rating and Raises Price Target for SentinelOne",
+      "url": "https://www.moomoo.com/news/post/1006130797/jefferies-maintains-sentinelone-sus-with-buy-rating-raises-target-price"
+     }
+    ],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T19:01:54Z",
+     "source": "fiscal.ai",
+     "headline": "SentinelOne Named Visionary Leader in Frost & Sullivan Frost Radar™: Endpoint Security, 2026",
+     "url": "https://www.barchart.com/press-releases/9098109/sentinelone-named-a-visionary-leader-in-frost-radar-for-endpoint-security-defending-the-ai-eras-most-important-attack-surface"
+    },
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T14:32:03Z",
+     "source": "fiscal.ai",
+     "headline": "HPE Integrates SentinelOne Threat Detection into Zerto Software",
+     "url": "https://www.barchart.com/press-releases/9094146/hpe-strengthens-sovereign-cloud-control-from-deployment-to-recovery"
+    },
+    {
+     "date": "2026-11-30",
+     "publishedAt": "2026-11-30T23:01:35Z",
+     "source": "fiscal.ai",
+     "headline": "Jefferies Maintains Buy Rating and Raises Price Target for SentinelOne",
+     "url": "https://www.moomoo.com/news/post/1006130797/jefferies-maintains-sentinelone-sus-with-buy-rating-raises-target-price"
+    }
+   ],
+   "news": {
+    "recentCount": 3,
+    "surge": 1.36,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 7985,
+    "putVolume": 6726,
+    "callPutRatio": 1.19,
+    "callVolToOI": 0.06,
+    "putVolToOI": 0.2,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 10,
+   "ticker": "OKTA",
+   "company": "Okta, Inc. Class A",
+   "sector": "Technology",
+   "score": 81.8,
+   "coveragePct": 100,
+   "lastClose": 210.34,
+   "stats": {
+    "ret1": 1.97,
+    "ret5": 6.17,
+    "ret21": 13.78,
+    "rsi14": 56,
+    "rvol": 2.13,
+    "atrPct": 7.25,
+    "relStrength63": 32.36,
+    "pctFromHigh52": -10.49,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 19.2,
+     "componentScore": 76.7,
+     "weightPct": 25,
+     "text": "Up +6.2% over 5 sessions and +13.8% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.8,
+     "componentScore": 98.5,
+     "weightPct": 15,
+     "text": "Last session volume 2.13× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 10.9,
+     "componentScore": 72.7,
+     "weightPct": 15,
+     "text": "1 article in the last 3 days (1× its prior pace); on Alpaca most-active lists"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 56"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 8.9,
+     "componentScore": 88.6,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 32.4 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 3,
+     "componentScore": 60.6,
+     "weightPct": 5,
+     "text": "Prior-session call volume 1.1× put volume"
+    }
+   ],
+   "topDrivers": [
+    "Up +6.2% over 5 sessions and +13.8% over 21 sessions",
+    "Last session volume 2.13× its 20-day average",
+    "1 article in the last 3 days (1× its prior pace); on Alpaca most-active lists"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-01",
+     "publishedAt": "2026-12-01T23:02:43Z",
+     "source": "fiscal.ai",
+     "headline": "Okta Reports Fiscal Q3 Earnings and Revenue Growth, Sets Q4 Guidance",
+     "url": "https://www.marketscreener.com/news/okta-fiscal-q3-adjusted-earnings-revenue-rise-q4-guidance-set-ce7851dfd08bfe23"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 24003,
+    "putVolume": 21899,
+    "callPutRatio": 1.1,
+    "callVolToOI": 0.39,
+    "putVolToOI": 0.34,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": true
+  },
+  {
+   "rank": 11,
+   "ticker": "GEO",
+   "company": "The GEO Group, Inc.",
+   "sector": "Commercial Services & Supplies",
+   "score": 81.6,
+   "coveragePct": 100,
+   "lastClose": 33.39,
+   "stats": {
+    "ret1": 4.18,
+    "ret5": 12.46,
+    "ret21": 19.72,
+    "rsi14": 63.7,
+    "rvol": 1.73,
+    "atrPct": 4.4,
+    "relStrength63": 12.7,
+    "pctFromHigh52": -0.57,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 22.4,
+     "componentScore": 89.6,
+     "weightPct": 25,
+     "text": "Up +12.5% over 5 sessions and +19.7% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.6,
+     "componentScore": 97.1,
+     "weightPct": 15,
+     "text": "Last session volume 1.73× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 63.7"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "attention",
+     "points": 9.9,
+     "componentScore": 65.8,
+     "weightPct": 15,
+     "text": "1 article in the last 3 days (1.38× its prior pace)"
+    },
+    {
+     "factor": "catalysts",
+     "points": 6,
+     "componentScore": 60,
+     "weightPct": 10,
+     "text": "1 catalyst-type headline"
+    },
+    {
+     "factor": "options",
+     "points": 4.5,
+     "componentScore": 90.4,
+     "weightPct": 5,
+     "text": "Prior-session call volume 17.99× put volume"
+    },
+    {
+     "factor": "relStrength",
+     "points": 4.2,
+     "componentScore": 42.2,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 12.7 points over 63 sessions"
+    }
+   ],
+   "topDrivers": [
+    "Up +12.5% over 5 sessions and +19.7% over 21 sessions",
+    "Last session volume 1.73× its 20-day average",
+    "RSI(14) 63.7"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [
+     {
+      "type": "buyback",
+      "label": "buyback",
+      "date": "2026-11-30",
+      "source": "fiscal.ai",
+      "headline": "The GEO Group, Inc. Enters Into $500 Million Accelerated Share Repurchase Agreement",
+      "url": "https://newsfilter.io/sources/entry-into-material-agreements"
+     }
+    ],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-11-30",
+     "publishedAt": "2026-11-30T14:32:20Z",
+     "source": "fiscal.ai",
+     "headline": "The GEO Group, Inc. Enters Into $500 Million Accelerated Share Repurchase Agreement",
+     "url": "https://newsfilter.io/sources/entry-into-material-agreements"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.38,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 3832,
+    "putVolume": 213,
+    "callPutRatio": 17.99,
+    "callVolToOI": 0.02,
+    "putVolToOI": 0.01,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 12,
+   "ticker": "LNG",
+   "company": "Cheniere Energy Inc",
+   "sector": "Energy",
+   "score": 81,
+   "coveragePct": 100,
+   "lastClose": 326.09,
+   "stats": {
+    "ret1": 1.83,
+    "ret5": 10.16,
+    "ret21": 4.63,
+    "rsi14": 68.6,
+    "rvol": 1.48,
+    "atrPct": 2.79,
+    "relStrength63": 13.65,
+    "pctFromHigh52": -1.4,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 17.3,
+     "componentScore": 69.1,
+     "weightPct": 25,
+     "text": "Up +10.2% over 5 sessions and +4.6% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 14.5,
+     "componentScore": 96.5,
+     "weightPct": 15,
+     "text": "4 articles in the last 3 days (2.12× its prior pace)"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.2,
+     "componentScore": 94.3,
+     "weightPct": 15,
+     "text": "Last session volume 1.48× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 68.6"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "catalysts",
+     "points": 7,
+     "componentScore": 70,
+     "weightPct": 10,
+     "text": "2 catalyst-type headlines"
+    },
+    {
+     "factor": "relStrength",
+     "points": 4.5,
+     "componentScore": 44.9,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 13.7 points over 63 sessions"
+    },
+    {
+     "factor": "options",
+     "points": 3.5,
+     "componentScore": 69.7,
+     "weightPct": 5,
+     "text": "Prior-session call volume 1.81× put volume"
+    }
+   ],
+   "topDrivers": [
+    "Up +10.2% over 5 sessions and +4.6% over 21 sessions",
+    "4 articles in the last 3 days (2.12× its prior pace)",
+    "Last session volume 1.48× its 20-day average"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [
+     {
+      "type": "approval",
+      "label": "regulatory approval",
+      "date": "2026-12-01",
+      "source": "fiscal.ai",
+      "headline": "Cheniere Energy Receives DOE Approval for Additional LNG Exports from Corpus Christi",
+      "url": "https://www.marketscreener.com/news/cheniere-approved-by-energy-department-for-additional-lng-exports-from-corpus-christi-facility-ce7851dfd18cf426"
+     },
+     {
+      "type": "upgrade",
+      "label": "analyst upgrade / price-target raise",
+      "date": "2026-12-01",
+      "source": "fiscal.ai",
+      "headline": "JP Morgan Raises Price Target for Cheniere Energy",
+      "url": "https://www.moomoo.com/hans/news/post/1006292990"
+     }
+    ],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-12-01",
+     "publishedAt": "2026-12-01T19:02:23Z",
+     "source": "fiscal.ai",
+     "headline": "Cheniere Energy Receives DOE Approval for Additional LNG Exports from Corpus Christi",
+     "url": "https://www.marketscreener.com/news/cheniere-approved-by-energy-department-for-additional-lng-exports-from-corpus-christi-facility-ce7851dfd18cf426"
+    },
+    {
+     "date": "2026-12-01",
+     "publishedAt": "2026-12-01T16:02:02Z",
+     "source": "fiscal.ai",
+     "headline": "JP Morgan Raises Price Target for Cheniere Energy",
+     "url": "https://www.moomoo.com/hans/news/post/1006292990"
+    },
+    {
+     "date": "2026-11-30",
+     "publishedAt": "2026-11-30T16:01:47Z",
+     "source": "fiscal.ai",
+     "headline": "Cheniere Announces Final Investment Decision on Phase 1 of SPL Expansion Project",
+     "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas"
+    }
+   ],
+   "news": {
+    "recentCount": 4,
+    "surge": 2.12,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 5554,
+    "putVolume": 3067,
+    "callPutRatio": 1.81,
+    "callVolToOI": 0.13,
+    "putVolToOI": 0.13,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 13,
+   "ticker": "FLYW",
+   "company": "Flywire Corporation Voting",
+   "sector": "Financial Services",
+   "score": 80,
+   "coveragePct": 95,
+   "lastClose": 23.59,
+   "stats": {
+    "ret1": 0,
+    "ret5": 5.69,
+    "ret21": 21.04,
+    "rsi14": 66.5,
+    "rvol": 1.03,
+    "atrPct": 3.76,
+    "relStrength63": 28.72,
+    "pctFromHigh52": -1.97,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 22.1,
+     "componentScore": 83.8,
+     "weightPct": 26.3,
+     "text": "Up +5.7% over 5 sessions and +21.0% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 11.8,
+     "componentScore": 74.8,
+     "weightPct": 15.8,
+     "text": "Last session volume 1.03× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 11,
+     "componentScore": 69.7,
+     "weightPct": 15.8,
+     "text": "1 article in the last 3 days (1.5× its prior pace)"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 66.5"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 8.8,
+     "componentScore": 83.4,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 28.7 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5.3,
+     "componentScore": 50,
+     "weightPct": 10.5,
+     "text": "No verified catalyst"
+    }
+   ],
+   "topDrivers": [
+    "Up +5.7% over 5 sessions and +21.0% over 21 sessions",
+    "Last session volume 1.03× its 20-day average",
+    "1 article in the last 3 days (1.5× its prior pace)"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-03",
+     "publishedAt": "2026-12-03T12:33:57Z",
+     "source": "fiscal.ai",
+     "headline": "Seaport Research Raises Flywire Price Target to $26",
+     "url": "https://www.moomoo.com/hans/news/post/1006557735"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.5,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-02"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 14,
+   "ticker": "CHYM",
+   "company": "Chime Financial, Inc. Class A",
+   "sector": "Financial Services",
+   "score": 79.9,
+   "coveragePct": 100,
+   "lastClose": 34.85,
+   "stats": {
+    "ret1": 1.51,
+    "ret5": 6.12,
+    "ret21": 22.15,
+    "rsi14": 66.6,
+    "rvol": 1.2,
+    "atrPct": 3.93,
+    "relStrength63": 7.75,
+    "pctFromHigh52": -1.97,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 21.6,
+     "componentScore": 86.4,
+     "weightPct": 25,
+     "text": "Up +6.1% over 5 sessions and +22.1% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 12.9,
+     "componentScore": 85.9,
+     "weightPct": 15,
+     "text": "Last session volume 1.2× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 11.5,
+     "componentScore": 76.4,
+     "weightPct": 15,
+     "text": "2 articles in the last 3 days (1.33× its prior pace)"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 66.6"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "catalysts",
+     "points": 7,
+     "componentScore": 70,
+     "weightPct": 10,
+     "text": "2 catalyst-type headlines"
+    },
+    {
+     "factor": "options",
+     "points": 4.6,
+     "componentScore": 91,
+     "weightPct": 5,
+     "text": "Prior-session call volume 4.01× put volume"
+    },
+    {
+     "factor": "relStrength",
+     "points": 2.3,
+     "componentScore": 23.1,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 7.8 points over 63 sessions"
+    }
+   ],
+   "topDrivers": [
+    "Up +6.1% over 5 sessions and +22.1% over 21 sessions",
+    "Last session volume 1.2× its 20-day average",
+    "2 articles in the last 3 days (1.33× its prior pace)"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [
+     {
+      "type": "upgrade",
+      "label": "analyst upgrade / price-target raise",
+      "date": "2026-12-03",
+      "source": "fiscal.ai",
+      "headline": "William O'Neil Initiates Chime Financial at Buy",
+      "url": "https://www.marketscreener.com/news/william-o-neil-initiates-chime-financial-at-buy-ce7851ddda8af624"
+     },
+     {
+      "type": "upgrade",
+      "label": "analyst upgrade / price-target raise",
+      "date": "2026-11-30",
+      "source": "fiscal.ai",
+      "headline": "Rothschild & Co Redburn Maintains Buy Rating and Raises Price Target for Chime Financial",
+      "url": "https://www.moomoo.com/stock/CHYM-US?chain_id=Name1K9-3FXPhg.1lgred0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FSITM-US%22%7D"
+     }
+    ],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-12-03",
+     "publishedAt": "2026-12-03T12:32:19Z",
+     "source": "fiscal.ai",
+     "headline": "William O'Neil Initiates Chime Financial at Buy",
+     "url": "https://www.marketscreener.com/news/william-o-neil-initiates-chime-financial-at-buy-ce7851ddda8af624"
+    },
+    {
+     "date": "2026-11-30",
+     "publishedAt": "2026-11-30T23:02:22Z",
+     "source": "fiscal.ai",
+     "headline": "Rothschild & Co Redburn Maintains Buy Rating and Raises Price Target for Chime Financial",
+     "url": "https://www.moomoo.com/stock/CHYM-US?chain_id=Name1K9-3FXPhg.1lgred0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FSITM-US%22%7D"
+    }
+   ],
+   "news": {
+    "recentCount": 2,
+    "surge": 1.33,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 2396,
+    "putVolume": 597,
+    "callPutRatio": 4.01,
+    "callVolToOI": 0.05,
+    "putVolToOI": 0.03,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 15,
+   "ticker": "MRNA",
+   "company": "Moderna, Inc.",
+   "sector": "Biotechnology",
+   "score": 79.6,
+   "coveragePct": 100,
+   "lastClose": 252.67,
+   "stats": {
+    "ret1": 5.93,
+    "ret5": 11.12,
+    "ret21": 14.42,
+    "rsi14": 60.6,
+    "rvol": 0.86,
+    "atrPct": 7.14,
+    "relStrength63": 70.98,
+    "pctFromHigh52": -10.02,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 20.7,
+     "componentScore": 82.8,
+     "weightPct": 25,
+     "text": "Up +11.1% over 5 sessions and +14.4% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 13.6,
+     "componentScore": 90.6,
+     "weightPct": 15,
+     "text": "3 articles in the last 3 days (1.25× its prior pace); on Alpaca most-active lists"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 60.6"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 9.8,
+     "componentScore": 98.1,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 71.0 points over 63 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 7.8,
+     "componentScore": 52.3,
+     "weightPct": 15,
+     "text": "Last session volume 0.86× its 20-day average"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 2.7,
+     "componentScore": 54.2,
+     "weightPct": 5,
+     "text": "Prior-session call volume 1.02× put volume"
+    }
+   ],
+   "topDrivers": [
+    "Up +11.1% over 5 sessions and +14.4% over 21 sessions",
+    "3 articles in the last 3 days (1.25× its prior pace); on Alpaca most-active lists",
+    "RSI(14) 60.6"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T16:02:13Z",
+     "source": "fiscal.ai",
+     "headline": "Moderna CEO Stéphane Bancel Discusses Strategic Outlook and mRNA Innovation",
+     "url": "https://www.prnewswire.com/news-releases/t-rowe-price-explores-what-investors-can-learn-from-moderna-ceos-long-term-bet-on-mrna-and-the-next-frontier-in-cancer-treatment-302954837.html"
+    },
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T11:31:31Z",
+     "source": "fiscal.ai",
+     "headline": "Moderna's Combination Vaccine for COVID-19 and Influenza Administered for the First Time",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/gegen-grippe-und-covid-moderna-kombi-impfstoff-erstmals-verabreicht-1036816346"
+    },
+    {
+     "date": "2026-12-01",
+     "publishedAt": "2026-12-01T11:31:57Z",
+     "source": "fiscal.ai",
+     "headline": "Jefferies Adjusts Price Target on Moderna to $200 From $215",
+     "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-moderna-to-200-from-215-ce7851dfdd8cf421"
+    }
+   ],
+   "news": {
+    "recentCount": 3,
+    "surge": 1.25,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 35125,
+    "putVolume": 34529,
+    "callPutRatio": 1.02,
+    "callVolToOI": 0.18,
+    "putVolToOI": 0.12,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": true
+  },
+  {
+   "rank": 16,
+   "ticker": "ARGX",
+   "company": "argenx SE American Depositary Shares",
+   "sector": "Biotechnology",
+   "score": 79.3,
+   "coveragePct": 100,
+   "lastClose": 1145.67,
+   "stats": {
+    "ret1": 16.1,
+    "ret5": 16.15,
+    "ret21": 30.94,
+    "rsi14": 78.5,
+    "rvol": 2.95,
+    "atrPct": 3.54,
+    "relStrength63": 11.99,
+    "pctFromHigh52": -2.38,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 24,
+     "componentScore": 96.1,
+     "weightPct": 25,
+     "text": "Up +16.1% over 5 sessions and +30.9% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 15,
+     "componentScore": 99.7,
+     "weightPct": 15,
+     "text": "Last session volume 2.95× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 14.6,
+     "componentScore": 97.3,
+     "weightPct": 15,
+     "text": "4 articles in the last 3 days (2.25× its prior pace)"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "rsi",
+     "points": 4,
+     "componentScore": 40,
+     "weightPct": 10,
+     "text": "RSI(14) 78.5"
+    },
+    {
+     "factor": "relStrength",
+     "points": 3.9,
+     "componentScore": 39,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 12.0 points over 63 sessions"
+    },
+    {
+     "factor": "options",
+     "points": 2.8,
+     "componentScore": 56.2,
+     "weightPct": 5,
+     "text": "Prior-session call volume 0.96× put volume"
+    }
+   ],
+   "topDrivers": [
+    "Up +16.1% over 5 sessions and +30.9% over 21 sessions",
+    "Last session volume 2.95× its 20-day average",
+    "4 articles in the last 3 days (2.25× its prior pace)"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-03",
+     "publishedAt": "2026-12-03T13:02:49Z",
+     "source": "fiscal.ai",
+     "headline": "RBC Lifts Price Target on argenx to $1,300 From $1,025",
+     "url": "https://www.marketscreener.com/news/rbc-lifts-price-target-on-argenx-to-1-300-from-1-025-keeps-outperform-rating-ce7851dddd8af321"
+    },
+    {
+     "date": "2026-12-03",
+     "publishedAt": "2026-12-03T13:02:49Z",
+     "source": "fiscal.ai",
+     "headline": "HC Wainwright Reaffirms Buy Rating and $1,291 Price Target for argenx",
+     "url": "https://www.moomoo.com/hans/news/post/1006545130"
+    },
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T15:31:47Z",
+     "source": "fiscal.ai",
+     "headline": "argenx Partners with Lumanity to Implement Evidence Illuminator Platform",
+     "url": "https://www.globenewswire.com/news-release/2026/12/02/3413848/0/en/lumanity-launches-evidence-illuminator-to-transform-integrated-evidence-generation-planning.html"
+    }
+   ],
+   "news": {
+    "recentCount": 4,
+    "surge": 2.25,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 1564,
+    "putVolume": 1625,
+    "callPutRatio": 0.96,
+    "callVolToOI": 0.37,
+    "putVolToOI": 0.34,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 17,
+   "ticker": "SMMT",
+   "company": "Summit Therapeutics Inc.",
+   "sector": "Biotechnology",
+   "score": 79.3,
+   "coveragePct": 100,
+   "lastClose": 27.69,
+   "stats": {
+    "ret1": 17.93,
+    "ret5": 163.71,
+    "ret21": 87.09,
+    "rsi14": 78.7,
+    "rvol": 2.17,
+    "atrPct": 7.61,
+    "relStrength63": 93.09,
+    "pctFromHigh52": -5.27,
+    "trend": "mixed"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 24.9,
+     "componentScore": 99.7,
+     "weightPct": 25,
+     "text": "Up +163.7% over 5 sessions and +87.1% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.8,
+     "componentScore": 98.7,
+     "weightPct": 15,
+     "text": "Last session volume 2.17× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 10.9,
+     "componentScore": 72.9,
+     "weightPct": 15,
+     "text": "1 article in the last 3 days (1.06× its prior pace); on Alpaca most-active lists"
+    },
+    {
+     "factor": "relStrength",
+     "points": 9.9,
+     "componentScore": 99.1,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 93.1 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 6,
+     "componentScore": 60,
+     "weightPct": 10,
+     "text": "1 catalyst-type headline"
+    },
+    {
+     "factor": "trend",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "Price above its 20-day average (trend structure: mixed)"
+    },
+    {
+     "factor": "rsi",
+     "points": 4,
+     "componentScore": 40,
+     "weightPct": 10,
+     "text": "RSI(14) 78.7"
+    },
+    {
+     "factor": "options",
+     "points": 3.8,
+     "componentScore": 76.7,
+     "weightPct": 5,
+     "text": "Prior-session call volume 2.18× put volume (unusual call activity)"
+    }
+   ],
+   "topDrivers": [
+    "Up +163.7% over 5 sessions and +87.1% over 21 sessions",
+    "Last session volume 2.17× its 20-day average",
+    "1 article in the last 3 days (1.06× its prior pace); on Alpaca most-active lists"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [
+     {
+      "type": "upgrade",
+      "label": "analyst upgrade / price-target raise",
+      "date": "2026-12-02",
+      "source": "fiscal.ai",
+      "headline": "Wolfe Research Upgrades Summit Therapeutics to Outperform",
+      "url": "https://www.marketscreener.com/news/wolfe-upgrades-summit-therapeutics-to-outperform-from-peer-perform-price-target-is-37-ce7851dcda8ff62d"
+     }
+    ],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T12:32:03Z",
+     "source": "fiscal.ai",
+     "headline": "Wolfe Research Upgrades Summit Therapeutics to Outperform",
+     "url": "https://www.marketscreener.com/news/wolfe-upgrades-summit-therapeutics-to-outperform-from-peer-perform-price-target-is-37-ce7851dcda8ff62d"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.06,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 35425,
+    "putVolume": 16241,
+    "callPutRatio": 2.18,
+    "callVolToOI": 0.21,
+    "putVolToOI": 0.17,
+    "openInterestAvailable": true,
+    "unusual": "calls"
+   },
+   "mostActive": true
+  },
+  {
+   "rank": 18,
+   "ticker": "G",
+   "company": "GENPACT LIMITED",
+   "sector": "Professional Services",
+   "score": 78.4,
+   "coveragePct": 95,
+   "lastClose": 45.46,
+   "stats": {
+    "ret1": 1.45,
+    "ret5": 5.92,
+    "ret21": 12.19,
+    "rsi14": 68.2,
+    "rvol": 1.19,
+    "atrPct": 2.9,
+    "relStrength63": 24.7,
+    "pctFromHigh52": -6.54,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 19.8,
+     "componentScore": 75.1,
+     "weightPct": 26.3,
+     "text": "Up +5.9% over 5 sessions and +12.2% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 13.4,
+     "componentScore": 84.8,
+     "weightPct": 15.8,
+     "text": "Last session volume 1.19× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 68.2"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "attention",
+     "points": 9.9,
+     "componentScore": 63,
+     "weightPct": 15.8,
+     "text": "2 articles in the last 3 days (0.83× its prior pace)"
+    },
+    {
+     "factor": "relStrength",
+     "points": 8,
+     "componentScore": 75.9,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 24.7 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 6.3,
+     "componentScore": 60,
+     "weightPct": 10.5,
+     "text": "1 catalyst-type headline"
+    }
+   ],
+   "topDrivers": [
+    "Up +5.9% over 5 sessions and +12.2% over 21 sessions",
+    "Last session volume 1.19× its 20-day average",
+    "RSI(14) 68.2"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [
+     {
+      "type": "upgrade",
+      "label": "analyst upgrade / price-target raise",
+      "date": "2026-12-02",
+      "source": "fiscal.ai",
+      "headline": "Susquehanna Upgrades Genpact to Positive",
+      "url": "https://www.marketscreener.com/news/susquehanna-upgrades-genpact-to-positive-from-neutral-54-price-target-ce7851dcdd8ffe26"
+     }
+    ],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T12:32:59Z",
+     "source": "fiscal.ai",
+     "headline": "Susquehanna Upgrades Genpact to Positive",
+     "url": "https://www.marketscreener.com/news/susquehanna-upgrades-genpact-to-positive-from-neutral-54-price-target-ce7851dcdd8ffe26"
+    },
+    {
+     "date": "2026-12-01",
+     "publishedAt": "2026-12-01T21:01:57Z",
+     "source": "fiscal.ai",
+     "headline": "Generali Sustainability Officer Discusses Climate Goals at COP31",
+     "url": "https://www.milanofinanza.it/news/cop31-il-ministro-fratin-all-evento-di-class-editori-non-un-completo-fallimento-ma-serve-leadership-202612011914357515"
+    }
+   ],
+   "news": {
+    "recentCount": 2,
+    "surge": 0.83,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-02"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 19,
+   "ticker": "ALGT",
+   "company": "Allegiant Travel Company",
+   "sector": "Airlines",
+   "score": 77.7,
+   "coveragePct": 95,
+   "lastClose": 96.52,
+   "stats": {
+    "ret1": 0.11,
+    "ret5": 1.55,
+    "ret21": 26.04,
+    "rsi14": 60.1,
+    "rvol": 0.99,
+    "atrPct": 5.15,
+    "relStrength63": 32.51,
+    "pctFromHigh52": -21.93,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 22.3,
+     "componentScore": 84.8,
+     "weightPct": 26.3,
+     "text": "Up +1.6% over 5 sessions and +26.0% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 10.9,
+     "componentScore": 69.3,
+     "weightPct": 15.8,
+     "text": "Last session volume 0.99× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 60.1"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 9.3,
+     "componentScore": 88.8,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 32.5 points over 63 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 8.9,
+     "componentScore": 56.6,
+     "weightPct": 15.8,
+     "text": "1 article in the last 3 days (1.2× its prior pace)"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5.3,
+     "componentScore": 50,
+     "weightPct": 10.5,
+     "text": "No verified catalyst"
+    }
+   ],
+   "topDrivers": [
+    "Up +1.6% over 5 sessions and +26.0% over 21 sessions",
+    "Last session volume 0.99× its 20-day average",
+    "RSI(14) 60.1"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-02",
+     "publishedAt": "2026-12-02T12:32:54Z",
+     "source": "fiscal.ai",
+     "headline": "Allegiant Travel to Introduce Free Amazon Leo Wi-Fi Across Combined Fleet in 2028",
+     "url": "https://mlq.ai/news/allegiant-picks-amazon-leo-for-free-wi-fi-on-nearly-200-jets-from-2028/"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.2,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-02"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 20,
+   "ticker": "SG",
+   "company": "Sweetgreen, Inc.",
+   "sector": "Hotels, Restaurants & Leisure",
+   "score": 77.1,
+   "coveragePct": 100,
+   "lastClose": 14.39,
+   "stats": {
+    "ret1": 7.55,
+    "ret5": 19.02,
+    "ret21": 25.46,
+    "rsi14": 70.4,
+    "rvol": 1.58,
+    "atrPct": 5.64,
+    "relStrength63": 117.26,
+    "pctFromHigh52": -0.69,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 23.7,
+     "componentScore": 94.7,
+     "weightPct": 25,
+     "text": "Up +19.0% over 5 sessions and +25.5% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.3,
+     "componentScore": 95.6,
+     "weightPct": 15,
+     "text": "Last session volume 1.58× its 20-day average"
+    },
+    {
+     "factor": "relStrength",
+     "points": 10,
+     "componentScore": 99.5,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 117.3 points over 63 sessions"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "rsi",
+     "points": 7,
+     "componentScore": 70,
+     "weightPct": 10,
+     "text": "RSI(14) 70.4"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 3.9,
+     "componentScore": 78.2,
+     "weightPct": 5,
+     "text": "Prior-session call volume 2.51× put volume"
+    },
+    {
+     "factor": "attention",
+     "points": 3.2,
+     "componentScore": 21,
+     "weightPct": 15,
+     "text": "0 articles in the last 3 days (0.8× its prior pace)"
+    }
+   ],
+   "topDrivers": [
+    "Up +19.0% over 5 sessions and +25.5% over 21 sessions",
+    "Last session volume 1.58× its 20-day average",
+    "Outperformed SPY by 117.3 points over 63 sessions"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [],
+   "news": {
+    "recentCount": 0,
+    "surge": 0.8,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-02",
+    "callVolume": 9525,
+    "putVolume": 3788,
+    "callPutRatio": 2.51,
+    "callVolToOI": 0.08,
+    "putVolToOI": 0.05,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": false
+  }
+ ],
+ "status": "published",
+ "publishedAt": "2026-12-03T13:54:18.156Z",
+ "visibleFrom": "2026-12-03T13:30:00.000Z",
+ "listHash": "0d31c6f05c643aec"
+}
