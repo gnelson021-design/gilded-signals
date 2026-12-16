@@ -1,0 +1,2335 @@
+{
+ "product": "Gilded Signals Daily Top 20",
+ "tradingDate": "2026-12-16",
+ "methodologyVersion": "m2-shadow",
+ "dataCutoff": {
+  "pricesThroughSession": "2026-12-15",
+  "pricesThroughCloseEt": "16:00",
+  "pricesThroughCloseUtc": "2026-12-15T21:00:00.000Z",
+  "newsThrough": "2026-12-16T05:13:23.224Z"
+ },
+ "generatedAt": "2026-12-16T05:13:23.224Z",
+ "universeSize": 1475,
+ "eligibleCount": 102,
+ "excludedPendingBuyouts": [
+  {
+   "ticker": "MOD",
+   "company": "Modexus Solutions, Inc.",
+   "headline": "Samsung Electronics to Acquire Modexus Solutions for $14.5 Billion",
+   "date": "2026-12-09",
+   "publishedAt": "2026-12-09T12:32:11Z",
+   "source": "fiscal.ai",
+   "url": "https://dailyjournal.news/news/2026-12-09/samsung-compra-fabricante-americana-de-refrigeracao-para-data-centers"
+  },
+  {
+   "ticker": "RYTM",
+   "company": "Rhythm Pharmaceuticals, Inc.",
+   "headline": "AstraZeneca to Acquire Rhythm Pharmaceuticals",
+   "date": "2026-12-15",
+   "publishedAt": "2026-12-15T12:32:19Z",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/astrazeneca--azn/astrazeneca-to-acquire-rhythm-pharmaceuticals/9925221"
+  }
+ ],
+ "freeRanks": [
+  11,
+  20
+ ],
+ "sources": [
+  "Alpaca SIP daily bars (completed sessions only)",
+  "Alpaca news (Benzinga)",
+  "Alpaca most-active screeners",
+  "Alpaca options snapshots + contracts (when available)",
+  "Finnhub earnings calendar",
+  "Finnhub company profile"
+ ],
+ "disclosure": "Factual momentum research generated automatically from verified market data. Rankings describe recent price, volume and news activity; they are not recommendations to buy or sell and not personal trades.",
+ "entries": [
+  {
+   "rank": 1,
+   "ticker": "RLAY",
+   "company": "Relay Therapeutics, Inc.",
+   "sector": "Biotechnology",
+   "score": 88.2,
+   "coveragePct": 100,
+   "lastClose": 22.81,
+   "stats": {
+    "ret1": 16.5,
+    "ret5": 27.89,
+    "ret21": 26.09,
+    "rsi14": 69.2,
+    "rvol": 3.59,
+    "atrPct": 5.5,
+    "relStrength63": 29.76,
+    "pctFromHigh52": -1.34,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 23.4,
+     "componentScore": 93.8,
+     "weightPct": 25,
+     "text": "Up +27.9% over 5 sessions and +26.1% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.4,
+     "componentScore": 95.7,
+     "weightPct": 15,
+     "text": "Last session volume 3.59× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 14.2,
+     "componentScore": 94.7,
+     "weightPct": 15,
+     "text": "2 articles in the last 3 days (1.85× its prior pace)"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 69.2"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 6.6,
+     "componentScore": 65.9,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 29.8 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 4.6,
+     "componentScore": 92.4,
+     "weightPct": 5,
+     "text": "Prior-session call volume 7.43× put volume (unusual call activity)"
+    }
+   ],
+   "topDrivers": [
+    "Up +27.9% over 5 sessions and +26.1% over 21 sessions",
+    "Last session volume 3.59× its 20-day average",
+    "2 articles in the last 3 days (1.85× its prior pace)"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T23:01:55Z",
+     "source": "fiscal.ai",
+     "headline": "TD Cowen Maintains Bullish Rating on Relay Therapeutics",
+     "url": "https://www.moomoo.com/ja/news/post/1007649878/td-cowen-maintains-relay-therapeutics-rlayus-with-buy-rating-maintains"
+    },
+    {
+     "date": "2026-12-14",
+     "publishedAt": "2026-12-14T23:01:52Z",
+     "source": "fiscal.ai",
+     "headline": "Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Vascular Anomalies",
+     "url": "https://www.morningstar.com/news/globe-newswire/9895763/relay-therapeutics-announces-updated-interim-clinical-data-for-zovegalisib-in-patients-with-pik3ca-driven-vascular-anomalies-at-the-68th-ash-annual-meeting"
+    }
+   ],
+   "news": {
+    "recentCount": 2,
+    "surge": 1.85,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-15",
+    "callVolume": 2318,
+    "putVolume": 312,
+    "callPutRatio": 7.43,
+    "callVolToOI": 0.12,
+    "putVolToOI": 0.02,
+    "openInterestAvailable": true,
+    "unusual": "calls"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 2,
+   "ticker": "ERAS",
+   "company": "Erasca, Inc.",
+   "sector": "Biotechnology",
+   "score": 84.4,
+   "coveragePct": 100,
+   "lastClose": 18.44,
+   "stats": {
+    "ret1": 1.37,
+    "ret5": 7.02,
+    "ret21": 17.75,
+    "rsi14": 60.2,
+    "rvol": 3.02,
+    "atrPct": 6.43,
+    "relStrength63": 28.74,
+    "pctFromHigh52": -24.05,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 19.4,
+     "componentScore": 77.4,
+     "weightPct": 25,
+     "text": "Up +7.0% over 5 sessions and +17.8% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 14.9,
+     "componentScore": 99.5,
+     "weightPct": 15,
+     "text": "5 articles in the last 3 days (3.5× its prior pace)"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.2,
+     "componentScore": 94.7,
+     "weightPct": 15,
+     "text": "Last session volume 3.02× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 60.2"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 6.3,
+     "componentScore": 63,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 28.7 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 4.6,
+     "componentScore": 91,
+     "weightPct": 5,
+     "text": "Prior-session call volume 21.5× put volume"
+    }
+   ],
+   "topDrivers": [
+    "Up +7.0% over 5 sessions and +17.8% over 21 sessions",
+    "5 articles in the last 3 days (3.5× its prior pace)",
+    "Last session volume 3.02× its 20-day average"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T19:03:52Z",
+     "source": "fiscal.ai",
+     "headline": "BofA Securities Adjusts Price Target on Erasca to $22",
+     "url": "https://de.marketscreener.com/boerse-nachrichten/erasca-inc-bofa-securities-gibt-eine-neutrale-bewertung-ab-ce7850dfd88df52c"
+    },
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T12:32:53Z",
+     "source": "fiscal.ai",
+     "headline": "Erasca Prices $400 Million Upsized Public Offering of Common Shares",
+     "url": "https://www.marketscreener.com/news/erasca-prices-400-million-upsized-public-offering-of-common-shares-ce7850ded189f421"
+    },
+    {
+     "date": "2026-12-14",
+     "publishedAt": "2026-12-14T23:01:49Z",
+     "source": "fiscal.ai",
+     "headline": "Erasca Announces Proposed $300 Million Public Offering of Common Stock",
+     "url": "https://www.quantisnow.com/insight/erasca-announces-proposed-public-offering-of-300-million-of-common-6827677"
+    }
+   ],
+   "news": {
+    "recentCount": 5,
+    "surge": 3.5,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-15",
+    "callVolume": 4924,
+    "putVolume": 229,
+    "callPutRatio": 21.5,
+    "callVolToOI": 0.05,
+    "putVolToOI": 0.01,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 3,
+   "ticker": "KOD",
+   "company": "Kodiak Sciences Inc",
+   "sector": "Biotechnology",
+   "score": 81.3,
+   "coveragePct": 100,
+   "lastClose": 123.09,
+   "stats": {
+    "ret1": 3.4,
+    "ret5": 8.1,
+    "ret21": 10.7,
+    "rsi14": 67,
+    "rvol": 3.98,
+    "atrPct": 5.48,
+    "relStrength63": 284.3,
+    "pctFromHigh52": -8.82,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 16.7,
+     "componentScore": 66.8,
+     "weightPct": 25,
+     "text": "Up +8.1% over 5 sessions and +10.7% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.5,
+     "componentScore": 96.6,
+     "weightPct": 15,
+     "text": "Last session volume 3.98× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 10.4,
+     "componentScore": 69.2,
+     "weightPct": 15,
+     "text": "1 article in the last 3 days (1.29× its prior pace)"
+    },
+    {
+     "factor": "relStrength",
+     "points": 10,
+     "componentScore": 99.5,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 284.3 points over 63 sessions"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 67"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 4.7,
+     "componentScore": 94,
+     "weightPct": 5,
+     "text": "Prior-session call volume 5.5× put volume (unusual call activity)"
+    }
+   ],
+   "topDrivers": [
+    "Up +8.1% over 5 sessions and +10.7% over 21 sessions",
+    "Last session volume 3.98× its 20-day average",
+    "1 article in the last 3 days (1.29× its prior pace)"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T12:32:05Z",
+     "source": "fiscal.ai",
+     "headline": "Kodiak Sciences Announces Positive Topline Results from Phase 3 PEAK Study of Keyzelody™ (KSI-101)",
+     "url": "https://stocknews.ai/signal/n-6b2128a31018d3cf2ac194c4"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.29,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-15",
+    "callVolume": 6630,
+    "putVolume": 1205,
+    "callPutRatio": 5.5,
+    "callVolToOI": 0.2,
+    "putVolToOI": 0.08,
+    "openInterestAvailable": true,
+    "unusual": "calls"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 4,
+   "ticker": "BB",
+   "company": "BlackBerry Limited",
+   "sector": "Technology",
+   "score": 80.6,
+   "coveragePct": 100,
+   "lastClose": 11.16,
+   "stats": {
+    "ret1": 4.69,
+    "ret5": 0.36,
+    "ret21": 25.39,
+    "rsi14": 64.9,
+    "rvol": 1.51,
+    "atrPct": 5.5,
+    "relStrength63": 54.76,
+    "pctFromHigh52": -17.88,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 20.1,
+     "componentScore": 80.3,
+     "weightPct": 25,
+     "text": "Up +0.4% over 5 sessions and +25.4% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 12.2,
+     "componentScore": 81.3,
+     "weightPct": 15,
+     "text": "Last session volume 1.51× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 64.9"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "attention",
+     "points": 9.8,
+     "componentScore": 65.4,
+     "weightPct": 15,
+     "text": "1 article in the last 3 days (1.13× its prior pace)"
+    },
+    {
+     "factor": "relStrength",
+     "points": 8.7,
+     "componentScore": 87,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 54.8 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 4.8,
+     "componentScore": 95,
+     "weightPct": 5,
+     "text": "Prior-session call volume 4.47× put volume (unusual call activity)"
+    }
+   ],
+   "topDrivers": [
+    "Up +0.4% over 5 sessions and +25.4% over 21 sessions",
+    "Last session volume 1.51× its 20-day average",
+    "RSI(14) 64.9"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T14:33:00Z",
+     "source": "fiscal.ai",
+     "headline": "BlackBerry Encryption Module Validated to FIPS 140-3 Standard",
+     "url": "https://stockhouse.com/news/newswire/2026/12/15/blackberry-encryption-module-validated-to-fips-140-3-standard"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.13,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-15",
+    "callVolume": 69853,
+    "putVolume": 15636,
+    "callPutRatio": 4.47,
+    "callVolToOI": 0.25,
+    "putVolToOI": 0.2,
+    "openInterestAvailable": true,
+    "unusual": "calls"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 5,
+   "ticker": "MBX",
+   "company": "MBX Biosciences, Inc.",
+   "sector": "Pharmaceuticals",
+   "score": 80.6,
+   "coveragePct": 95,
+   "lastClose": 82.84,
+   "stats": {
+    "ret1": 3.12,
+    "ret5": 69.1,
+    "ret21": 48.09,
+    "rsi14": 68.2,
+    "rvol": 1.22,
+    "atrPct": 7.43,
+    "relStrength63": 43.23,
+    "pctFromHigh52": -3.49,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 25.7,
+     "componentScore": 97.6,
+     "weightPct": 26.3,
+     "text": "Up +69.1% over 5 sessions and +48.1% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 10.6,
+     "componentScore": 67.3,
+     "weightPct": 15.8,
+     "text": "Last session volume 1.22× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 68.2"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "attention",
+     "points": 9.4,
+     "componentScore": 59.6,
+     "weightPct": 15.8,
+     "text": "1 article in the last 3 days (0.95× its prior pace)"
+    },
+    {
+     "factor": "relStrength",
+     "points": 8.6,
+     "componentScore": 81.3,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 43.2 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5.3,
+     "componentScore": 50,
+     "weightPct": 10.5,
+     "text": "No verified catalyst"
+    }
+   ],
+   "topDrivers": [
+    "Up +69.1% over 5 sessions and +48.1% over 21 sessions",
+    "Last session volume 1.22× its 20-day average",
+    "RSI(14) 68.2"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T12:32:29Z",
+     "source": "fiscal.ai",
+     "headline": "MBX Biosciences to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+     "url": "https://www.manilatimes.net/business/market-overview"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 0.95,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-15"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 6,
+   "ticker": "LSCC",
+   "company": "Lattice Semiconductor Corporation",
+   "sector": "Semiconductors",
+   "score": 76.6,
+   "coveragePct": 100,
+   "lastClose": 157.19,
+   "stats": {
+    "ret1": 2.26,
+    "ret5": 13.19,
+    "ret21": 39.91,
+    "rsi14": 70.4,
+    "rvol": 1.09,
+    "atrPct": 6.82,
+    "relStrength63": 56.53,
+    "pctFromHigh52": -3.68,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 23.2,
+     "componentScore": 92.8,
+     "weightPct": 25,
+     "text": "Up +13.2% over 5 sessions and +39.9% over 21 sessions"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "attention",
+     "points": 9.8,
+     "componentScore": 65.4,
+     "weightPct": 15,
+     "text": "1 article in the last 3 days (1.13× its prior pace)"
+    },
+    {
+     "factor": "relStrength",
+     "points": 8.9,
+     "componentScore": 88.9,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 56.5 points over 63 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 8.1,
+     "componentScore": 54.3,
+     "weightPct": 15,
+     "text": "Last session volume 1.09× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 7,
+     "componentScore": 70,
+     "weightPct": 10,
+     "text": "RSI(14) 70.4"
+    },
+    {
+     "factor": "catalysts",
+     "points": 6,
+     "componentScore": 60,
+     "weightPct": 10,
+     "text": "1 catalyst-type headline"
+    },
+    {
+     "factor": "options",
+     "points": 3.6,
+     "componentScore": 72.4,
+     "weightPct": 5,
+     "text": "Prior-session call volume 2.04× put volume"
+    }
+   ],
+   "topDrivers": [
+    "Up +13.2% over 5 sessions and +39.9% over 21 sessions",
+    "Price above its 20-, 50- and 200-day averages, stacked in order",
+    "1 article in the last 3 days (1.13× its prior pace)"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [
+     {
+      "type": "upgrade",
+      "label": "analyst upgrade / price-target raise",
+      "date": "2026-12-14",
+      "source": "fiscal.ai",
+      "headline": "BofA Securities Upgrades Lattice Semiconductor to Neutral",
+      "url": "https://www.marketscreener.com/news/bofa-securities-upgrades-lattice-semiconductor-to-neutral-from-underperform-ce7850ded981f725"
+     }
+    ],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-12-14",
+     "publishedAt": "2026-12-14T12:32:23Z",
+     "source": "fiscal.ai",
+     "headline": "BofA Securities Upgrades Lattice Semiconductor to Neutral",
+     "url": "https://www.marketscreener.com/news/bofa-securities-upgrades-lattice-semiconductor-to-neutral-from-underperform-ce7850ded981f725"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.13,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-15",
+    "callVolume": 3393,
+    "putVolume": 1667,
+    "callPutRatio": 2.04,
+    "callVolToOI": 0.09,
+    "putVolToOI": 0.07,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 7,
+   "ticker": "MANE",
+   "company": "Veradermics, Incorporated",
+   "sector": "Pharmaceuticals",
+   "score": 76.6,
+   "coveragePct": 95,
+   "lastClose": 147.17,
+   "stats": {
+    "ret1": 14.31,
+    "ret5": 15.71,
+    "ret21": 13.5,
+    "rsi14": 62.2,
+    "rvol": 2.63,
+    "atrPct": 5.61,
+    "relStrength63": 52.38,
+    "pctFromHigh52": -6.04,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 22.1,
+     "componentScore": 84.1,
+     "weightPct": 26.3,
+     "text": "Up +15.7% over 5 sessions and +13.5% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14.8,
+     "componentScore": 93.8,
+     "weightPct": 15.8,
+     "text": "Last session volume 2.63× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 62.2"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 9.1,
+     "componentScore": 86.1,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 52.4 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5.3,
+     "componentScore": 50,
+     "weightPct": 10.5,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "attention",
+     "points": 4.3,
+     "componentScore": 27.4,
+     "weightPct": 15.8,
+     "text": "0 articles in the last 3 days (0.86× its prior pace)"
+    }
+   ],
+   "topDrivers": [
+    "Up +15.7% over 5 sessions and +13.5% over 21 sessions",
+    "Last session volume 2.63× its 20-day average",
+    "RSI(14) 62.2"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [],
+   "news": {
+    "recentCount": 0,
+    "surge": 0.86,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-15"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 8,
+   "ticker": "CSCO",
+   "company": "Cisco Systems, Inc. Common Stock (DE)",
+   "sector": "Communications",
+   "score": 75.4,
+   "coveragePct": 100,
+   "lastClose": 118.44,
+   "stats": {
+    "ret1": -0.48,
+    "ret5": 1.22,
+    "ret21": 23.84,
+    "rsi14": 66.1,
+    "rvol": 1.18,
+    "atrPct": 4.03,
+    "relStrength63": 18.62,
+    "pctFromHigh52": -9.15,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 19.8,
+     "componentScore": 79.3,
+     "weightPct": 25,
+     "text": "Up +1.2% over 5 sessions and +23.8% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 14.1,
+     "componentScore": 93.8,
+     "weightPct": 15,
+     "text": "3 articles in the last 3 days (1.07× its prior pace); on Alpaca most-active lists"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 66.1"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relVolume",
+     "points": 9.4,
+     "componentScore": 62.5,
+     "weightPct": 15,
+     "text": "Last session volume 1.18× its 20-day average"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "relStrength",
+     "points": 3.6,
+     "componentScore": 36.1,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 18.6 points over 63 sessions"
+    },
+    {
+     "factor": "options",
+     "points": 3.5,
+     "componentScore": 70.3,
+     "weightPct": 5,
+     "text": "Prior-session call volume 1.9× put volume"
+    }
+   ],
+   "topDrivers": [
+    "Up +1.2% over 5 sessions and +23.8% over 21 sessions",
+    "3 articles in the last 3 days (1.07× its prior pace); on Alpaca most-active lists",
+    "RSI(14) 66.1"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T16:02:04Z",
+     "source": "fiscal.ai",
+     "headline": "Cisco Establishes AI Research Consortium and Appoints Chief AI Advisor",
+     "url": "https://www.newswire.ca/news-releases/cisco-names-turing-award-winner-richard-sutton-to-lead-new-9m-agentic-ai-research-consortium-with-the-university-of-alberta-863695630.html"
+    },
+    {
+     "date": "2026-12-14",
+     "publishedAt": "2026-12-14T14:31:36Z",
+     "source": "fiscal.ai",
+     "headline": "Cisco Investments Participates in $85 Million Series C Funding for NetBox Labs",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420670/0/en/netbox-labs-raises-85-million-series-c-to-help-enterprises-manage-networks-strained-by-ai-attracting-investment-from-lead-edge-capital-and-deep-bench-of-strategic-investors.html"
+    },
+    {
+     "date": "2026-12-13",
+     "publishedAt": "2026-12-14T02:01:36Z",
+     "source": "fiscal.ai",
+     "headline": "Cisco Signs Memorandum of Understanding with Azerbaijan's Ministry of Digital Development and Transport",
+     "url": "https://www.einpresswire.com/article/962299514/several-documents-signed-in-miami-in-presence-of-president-ilham-aliyev"
+    }
+   ],
+   "news": {
+    "recentCount": 3,
+    "surge": 1.07,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-15",
+    "callVolume": 25387,
+    "putVolume": 13390,
+    "callPutRatio": 1.9,
+    "callVolToOI": 0.09,
+    "putVolToOI": 0.05,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": true
+  },
+  {
+   "rank": 9,
+   "ticker": "KRYS",
+   "company": "Krystal Biotech, Inc.",
+   "sector": "Biotechnology",
+   "score": 74.8,
+   "coveragePct": 95,
+   "lastClose": 362.46,
+   "stats": {
+    "ret1": 2.46,
+    "ret5": 1.87,
+    "ret21": 18.75,
+    "rsi14": 64.8,
+    "rvol": 1.43,
+    "atrPct": 3.23,
+    "relStrength63": 16.34,
+    "pctFromHigh52": -5.25,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 18.6,
+     "componentScore": 70.7,
+     "weightPct": 26.3,
+     "text": "Up +1.9% over 5 sessions and +18.8% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 14.1,
+     "componentScore": 89.4,
+     "weightPct": 15.8,
+     "text": "2 articles in the last 3 days (1.71× its prior pace)"
+    },
+    {
+     "factor": "relVolume",
+     "points": 12.4,
+     "componentScore": 78.4,
+     "weightPct": 15.8,
+     "text": "Last session volume 1.43× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 64.8"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5.3,
+     "componentScore": 50,
+     "weightPct": 10.5,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "relStrength",
+     "points": 3.4,
+     "componentScore": 32.2,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 16.3 points over 63 sessions"
+    }
+   ],
+   "topDrivers": [
+    "Up +1.9% over 5 sessions and +18.8% over 21 sessions",
+    "2 articles in the last 3 days (1.71× its prior pace)",
+    "Last session volume 1.43× its 20-day average"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T23:01:45Z",
+     "source": "fiscal.ai",
+     "headline": "Krystal Biotech to Announce Clinical Results from HALITE-1 Study",
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3422140/0/en/krystal-biotech-to-announce-clinical-results-from-halite-1-study-evaluating-kb111-in-patients-with-hailey-hailey-disease.html"
+    },
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T14:32:48Z",
+     "source": "fiscal.ai",
+     "headline": "BofA Securities Adjusts Krystal Biotech Price Target to $410 From $390",
+     "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-krystal-biotech-price-target-to-410-from-390-maintains-buy-rating-ce7850dfd98df123"
+    }
+   ],
+   "news": {
+    "recentCount": 2,
+    "surge": 1.71,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-15"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 10,
+   "ticker": "SHOP",
+   "company": "Shopify Inc. Class A subordinate voting shares",
+   "sector": "Technology",
+   "score": 73.3,
+   "coveragePct": 100,
+   "lastClose": 168.52,
+   "stats": {
+    "ret1": 2.61,
+    "ret5": 11.71,
+    "ret21": 14.57,
+    "rsi14": 65,
+    "rvol": 1.19,
+    "atrPct": 5.22,
+    "relStrength63": 38.35,
+    "pctFromHigh52": -6.83,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 20.3,
+     "componentScore": 81.3,
+     "weightPct": 25,
+     "text": "Up +11.7% over 5 sessions and +14.6% over 21 sessions"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 65"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relVolume",
+     "points": 9.6,
+     "componentScore": 63.9,
+     "weightPct": 15,
+     "text": "Last session volume 1.19× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 8.3,
+     "componentScore": 55.3,
+     "weightPct": 15,
+     "text": "0 articles in the last 3 days (0.43× its prior pace); on Alpaca most-active lists"
+    },
+    {
+     "factor": "relStrength",
+     "points": 7.5,
+     "componentScore": 75.5,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 38.4 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 2.6,
+     "componentScore": 52,
+     "weightPct": 5,
+     "text": "Prior-session call volume 0.92× put volume"
+    }
+   ],
+   "topDrivers": [
+    "Up +11.7% over 5 sessions and +14.6% over 21 sessions",
+    "RSI(14) 65",
+    "Price above its 20-, 50- and 200-day averages, stacked in order"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [],
+   "news": {
+    "recentCount": 0,
+    "surge": 0.43,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-15",
+    "callVolume": 30143,
+    "putVolume": 32797,
+    "callPutRatio": 0.92,
+    "callVolToOI": 0.22,
+    "putVolToOI": 0.2,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": true
+  },
+  {
+   "rank": 11,
+   "ticker": "VKTX",
+   "company": "Viking Therapeutics, Inc.",
+   "sector": "Biotechnology",
+   "score": 72.8,
+   "coveragePct": 100,
+   "lastClose": 40.13,
+   "stats": {
+    "ret1": 1.11,
+    "ret5": 29.83,
+    "ret21": 37.34,
+    "rsi14": 68.2,
+    "rvol": 0.92,
+    "atrPct": 6.33,
+    "relStrength63": 44.63,
+    "pctFromHigh52": -6.89,
+    "trend": "mixed"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 23.7,
+     "componentScore": 94.7,
+     "weightPct": 25,
+     "text": "Up +29.8% over 5 sessions and +37.3% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 11,
+     "componentScore": 73.1,
+     "weightPct": 15,
+     "text": "1 article in the last 3 days (1.38× its prior pace)"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 68.2"
+    },
+    {
+     "factor": "relStrength",
+     "points": 8.2,
+     "componentScore": 82.2,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 44.6 points over 63 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 5.7,
+     "componentScore": 38,
+     "weightPct": 15,
+     "text": "Last session volume 0.92× its 20-day average"
+    },
+    {
+     "factor": "trend",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "Price above its 20-day average (trend structure: mixed)"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 4.2,
+     "componentScore": 84.6,
+     "weightPct": 5,
+     "text": "Prior-session call volume 3.01× put volume (unusual call activity)"
+    }
+   ],
+   "topDrivers": [
+    "Up +29.8% over 5 sessions and +37.3% over 21 sessions",
+    "1 article in the last 3 days (1.38× its prior pace)",
+    "RSI(14) 68.2"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-14",
+     "publishedAt": "2026-12-14T12:32:08Z",
+     "source": "fiscal.ai",
+     "headline": "Viking Therapeutics Insider Sold Shares Worth $1,289,232",
+     "url": "https://www.marketscreener.com/news/viking-therapeutics-insider-sold-shares-worth-1-289-232-according-to-a-recent-sec-filing-ce7850d9d18bf125"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.38,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-15",
+    "callVolume": 23765,
+    "putVolume": 7896,
+    "callPutRatio": 3.01,
+    "callVolToOI": 0.14,
+    "putVolToOI": 0.32,
+    "openInterestAvailable": true,
+    "unusual": "calls"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 12,
+   "ticker": "RBLX",
+   "company": "Roblox Corporation",
+   "sector": "Media",
+   "score": 71.9,
+   "coveragePct": 100,
+   "lastClose": 71.65,
+   "stats": {
+    "ret1": 1.63,
+    "ret5": 4.71,
+    "ret21": 43.56,
+    "rsi14": 75.6,
+    "rvol": 1.01,
+    "atrPct": 5.22,
+    "relStrength63": 59.75,
+    "pctFromHigh52": -21.34,
+    "trend": "mixed"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 23,
+     "componentScore": 91.8,
+     "weightPct": 25,
+     "text": "Up +4.7% over 5 sessions and +43.6% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 14.5,
+     "componentScore": 96.6,
+     "weightPct": 15,
+     "text": "6 articles in the last 3 days (2× its prior pace)"
+    },
+    {
+     "factor": "relStrength",
+     "points": 9,
+     "componentScore": 89.9,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 59.8 points over 63 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 7.2,
+     "componentScore": 48.1,
+     "weightPct": 15,
+     "text": "Last session volume 1.01× its 20-day average"
+    },
+    {
+     "factor": "catalysts",
+     "points": 7,
+     "componentScore": 70,
+     "weightPct": 10,
+     "text": "2 catalyst-type headlines"
+    },
+    {
+     "factor": "trend",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "Price above its 20-day average (trend structure: mixed)"
+    },
+    {
+     "factor": "rsi",
+     "points": 4,
+     "componentScore": 40,
+     "weightPct": 10,
+     "text": "RSI(14) 75.6"
+    },
+    {
+     "factor": "options",
+     "points": 2.2,
+     "componentScore": 44.8,
+     "weightPct": 5,
+     "text": "Prior-session call volume 0.78× put volume"
+    }
+   ],
+   "topDrivers": [
+    "Up +4.7% over 5 sessions and +43.6% over 21 sessions",
+    "6 articles in the last 3 days (2× its prior pace)",
+    "Outperformed SPY by 59.8 points over 63 sessions"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [
+     {
+      "type": "upgrade",
+      "label": "analyst upgrade / price-target raise",
+      "date": "2026-12-14",
+      "source": "fiscal.ai",
+      "headline": "Jefferies Raises Price Target on Roblox to $45",
+      "url": "https://www.finanzen.at/nachrichten/aktien/dpa-afx-boersentag-auf-einen-blick-leicht-im-minus-erwartet-teil-1-1036839444"
+     },
+     {
+      "type": "upgrade",
+      "label": "analyst upgrade / price-target raise",
+      "date": "2026-12-14",
+      "source": "fiscal.ai",
+      "headline": "Wedbush Raises Price Target on Roblox to $70 From $52",
+      "url": "https://www.marketscreener.com/news/wedbush-raises-price-target-on-roblox-to-70-from-52-keeps-neutral-rating-ce7850ded888f72d"
+     }
+    ],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-16T03:02:19Z",
+     "source": "fiscal.ai",
+     "headline": "Roblox Releases 2026 Annual Trend Report",
+     "url": "https://www.newswire.co.kr/newsRead.php?no=1049613"
+    },
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T14:32:11Z",
+     "source": "fiscal.ai",
+     "headline": "Roblox Begins Testing Skippable Pre-Roll Video Ads on Mobile",
+     "url": "https://www.techmeme.com/261215/p21"
+    },
+    {
+     "date": "2026-12-14",
+     "publishedAt": "2026-12-15T03:02:06Z",
+     "source": "fiscal.ai",
+     "headline": "Roblox Partners with Coda for Robux Distribution in Southeast Asia",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261214cn17768/coda-partners-with-roblox-to-expand-access-to-robux-across-southeast-asia"
+    }
+   ],
+   "news": {
+    "recentCount": 6,
+    "surge": 2,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-15",
+    "callVolume": 18336,
+    "putVolume": 23622,
+    "callPutRatio": 0.78,
+    "callVolToOI": 0.1,
+    "putVolToOI": 0.22,
+    "openInterestAvailable": true,
+    "unusual": null
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 13,
+   "ticker": "XERS",
+   "company": "Xeris Biopharma Holdings, Inc.",
+   "sector": "Pharmaceuticals",
+   "score": 70.8,
+   "coveragePct": 100,
+   "lastClose": 20.24,
+   "stats": {
+    "ret1": 5.53,
+    "ret5": 9.23,
+    "ret21": 21.49,
+    "rsi14": 77.8,
+    "rvol": 1.55,
+    "atrPct": 3.71,
+    "relStrength63": 168.84,
+    "pctFromHigh52": -1.27,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 21.8,
+     "componentScore": 87,
+     "weightPct": 25,
+     "text": "Up +9.2% over 5 sessions and +21.5% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 12.4,
+     "componentScore": 82.7,
+     "weightPct": 15,
+     "text": "Last session volume 1.55× its 20-day average"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 9.8,
+     "componentScore": 97.6,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 168.8 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "attention",
+     "points": 4.1,
+     "componentScore": 27.4,
+     "weightPct": 15,
+     "text": "0 articles in the last 3 days (0.92× its prior pace)"
+    },
+    {
+     "factor": "rsi",
+     "points": 4,
+     "componentScore": 40,
+     "weightPct": 10,
+     "text": "RSI(14) 77.8"
+    },
+    {
+     "factor": "options",
+     "points": 3.7,
+     "componentScore": 74.8,
+     "weightPct": 5,
+     "text": "Prior-session call volume 2.14× put volume (unusual call activity)"
+    }
+   ],
+   "topDrivers": [
+    "Up +9.2% over 5 sessions and +21.5% over 21 sessions",
+    "Last session volume 1.55× its 20-day average",
+    "Price above its 20-, 50- and 200-day averages, stacked in order"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [],
+   "news": {
+    "recentCount": 0,
+    "surge": 0.92,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-15",
+    "callVolume": 1379,
+    "putVolume": 644,
+    "callPutRatio": 2.14,
+    "callVolToOI": 0.14,
+    "putVolToOI": 0.27,
+    "openInterestAvailable": true,
+    "unusual": "calls"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 14,
+   "ticker": "CPA",
+   "company": "Copa Holdings, S.A.",
+   "sector": "Airlines",
+   "score": 70.5,
+   "coveragePct": 95,
+   "lastClose": 157.27,
+   "stats": {
+    "ret1": 2.6,
+    "ret5": 6.78,
+    "ret21": 11.64,
+    "rsi14": 60.9,
+    "rvol": 1.07,
+    "atrPct": 3.61,
+    "relStrength63": 31.35,
+    "pctFromHigh52": -2.31,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 17.1,
+     "componentScore": 64.9,
+     "weightPct": 26.3,
+     "text": "Up +6.8% over 5 sessions and +11.6% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 11.5,
+     "componentScore": 73.1,
+     "weightPct": 15.8,
+     "text": "1 article in the last 3 days (1.38× its prior pace)"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 60.9"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relVolume",
+     "points": 8.4,
+     "componentScore": 53.4,
+     "weightPct": 15.8,
+     "text": "Last session volume 1.07× its 20-day average"
+    },
+    {
+     "factor": "relStrength",
+     "points": 7.2,
+     "componentScore": 68.8,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 31.4 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5.3,
+     "componentScore": 50,
+     "weightPct": 10.5,
+     "text": "No verified catalyst"
+    }
+   ],
+   "topDrivers": [
+    "Up +6.8% over 5 sessions and +11.6% over 21 sessions",
+    "1 article in the last 3 days (1.38× its prior pace)",
+    "RSI(14) 60.9"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-14",
+     "publishedAt": "2026-12-14T19:02:46Z",
+     "source": "fiscal.ai",
+     "headline": "UBS Adjusts Price Target on Copa Holdings to $210 From $185, Keeps Buy Rating",
+     "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-copa-holdings-to-210-from-185-keeps-buy-rating-ce7850dedb80f226"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.38,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-15"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 15,
+   "ticker": "PCG",
+   "company": "PG&E Corporation",
+   "sector": "Utilities",
+   "score": 70.4,
+   "coveragePct": 100,
+   "lastClose": 14.77,
+   "stats": {
+    "ret1": 2.36,
+    "ret5": 3.29,
+    "ret21": 11.47,
+    "rsi14": 62.4,
+    "rvol": 1.63,
+    "atrPct": 2.73,
+    "relStrength63": 19.32,
+    "pctFromHigh52": -22.89,
+    "trend": "mixed"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 14.5,
+     "componentScore": 58.2,
+     "weightPct": 25,
+     "text": "Up +3.3% over 5 sessions and +11.5% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 14.4,
+     "componentScore": 95.7,
+     "weightPct": 15,
+     "text": "3 articles in the last 3 days (1.76× its prior pace); on Alpaca most-active lists"
+    },
+    {
+     "factor": "relVolume",
+     "points": 13.1,
+     "componentScore": 87.5,
+     "weightPct": 15,
+     "text": "Last session volume 1.63× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 62.4"
+    },
+    {
+     "factor": "trend",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "Price above its 20-day average (trend structure: mixed)"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 4.6,
+     "componentScore": 92.8,
+     "weightPct": 5,
+     "text": "Prior-session call volume 20.94× put volume (unusual call activity)"
+    },
+    {
+     "factor": "relStrength",
+     "points": 3.8,
+     "componentScore": 38,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 19.3 points over 63 sessions"
+    }
+   ],
+   "topDrivers": [
+    "Up +3.3% over 5 sessions and +11.5% over 21 sessions",
+    "3 articles in the last 3 days (1.76× its prior pace); on Alpaca most-active lists",
+    "Last session volume 1.63× its 20-day average"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T23:02:57Z",
+     "source": "fiscal.ai",
+     "headline": "Morgan Stanley Adjusts PG&E Price Target to $22",
+     "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-pg-e-to-22-from-23-keeps-equalweight-rating-ce7850dfd88cff2c"
+    },
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T23:02:57Z",
+     "source": "fiscal.ai",
+     "headline": "PG&E Completes 400 Miles of Undergrounding in 2026",
+     "url": "https://www.prnewswire.com/news-releases/pge-completes-400-miles-of-undergrounding-in-2026-largest-yearly-total-ever-302968134.html"
+    },
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T12:31:42Z",
+     "source": "fiscal.ai",
+     "headline": "PG&E Participates in Downtown Business Fund for San Francisco Revitalization",
+     "url": "https://www.prnewswire.com/news-releases/san-francisco-downtown-development-corporation-and-sf-new-deal-celebrate-early-momentum-as-first-downtown-business-fund-businesses-sign-long-term-leases-302967282.html"
+    }
+   ],
+   "news": {
+    "recentCount": 3,
+    "surge": 1.76,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-15",
+    "callVolume": 246926,
+    "putVolume": 11790,
+    "callPutRatio": 20.94,
+    "callVolToOI": 0.14,
+    "putVolToOI": 0.04,
+    "openInterestAvailable": true,
+    "unusual": "calls"
+   },
+   "mostActive": true
+  },
+  {
+   "rank": 16,
+   "ticker": "BBIO",
+   "company": "BridgeBio Pharma, Inc.",
+   "sector": "Biotechnology",
+   "score": 70.2,
+   "coveragePct": 95,
+   "lastClose": 91.07,
+   "stats": {
+    "ret1": 0.49,
+    "ret5": 2.78,
+    "ret21": 16.31,
+    "rsi14": 66.6,
+    "rvol": 1.59,
+    "atrPct": 3.12,
+    "relStrength63": 42.02,
+    "pctFromHigh52": -2.51,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 17.8,
+     "componentScore": 67.8,
+     "weightPct": 26.3,
+     "text": "Up +2.8% over 5 sessions and +16.3% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 13.3,
+     "componentScore": 84.1,
+     "weightPct": 15.8,
+     "text": "Last session volume 1.59× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 66.6"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 8.5,
+     "componentScore": 80.3,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 42.0 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5.3,
+     "componentScore": 50,
+     "weightPct": 10.5,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "attention",
+     "points": 4.3,
+     "componentScore": 27.4,
+     "weightPct": 15.8,
+     "text": "0 articles in the last 3 days (0.71× its prior pace)"
+    }
+   ],
+   "topDrivers": [
+    "Up +2.8% over 5 sessions and +16.3% over 21 sessions",
+    "Last session volume 1.59× its 20-day average",
+    "RSI(14) 66.6"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [],
+   "news": {
+    "recentCount": 0,
+    "surge": 0.71,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-15"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 17,
+   "ticker": "BRBR",
+   "company": "BellRing Brands, Inc.",
+   "sector": "Consumer products",
+   "score": 70.2,
+   "coveragePct": 95,
+   "lastClose": 17.85,
+   "stats": {
+    "ret1": 6.06,
+    "ret5": 1.02,
+    "ret21": 69.03,
+    "rsi14": 75.9,
+    "rvol": 0.96,
+    "atrPct": 4.99,
+    "relStrength63": 105.05,
+    "pctFromHigh52": -46.41,
+    "trend": "mixed"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 25.2,
+     "componentScore": 95.7,
+     "weightPct": 26.3,
+     "text": "Up +1.0% over 5 sessions and +69.0% over 21 sessions"
+    },
+    {
+     "factor": "attention",
+     "points": 12.3,
+     "componentScore": 77.9,
+     "weightPct": 15.8,
+     "text": "1 article in the last 3 days (1.5× its prior pace)"
+    },
+    {
+     "factor": "relStrength",
+     "points": 10.1,
+     "componentScore": 95.7,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 105.0 points over 63 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 6.8,
+     "componentScore": 42.8,
+     "weightPct": 15.8,
+     "text": "Last session volume 0.96× its 20-day average"
+    },
+    {
+     "factor": "catalysts",
+     "points": 6.3,
+     "componentScore": 60,
+     "weightPct": 10.5,
+     "text": "1 catalyst-type headline"
+    },
+    {
+     "factor": "trend",
+     "points": 5.3,
+     "componentScore": 50,
+     "weightPct": 10.5,
+     "text": "Price above its 20-day average (trend structure: mixed)"
+    },
+    {
+     "factor": "rsi",
+     "points": 4.2,
+     "componentScore": 40,
+     "weightPct": 10.5,
+     "text": "RSI(14) 75.9"
+    }
+   ],
+   "topDrivers": [
+    "Up +1.0% over 5 sessions and +69.0% over 21 sessions",
+    "1 article in the last 3 days (1.5× its prior pace)",
+    "Outperformed SPY by 105.0 points over 63 sessions"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [
+     {
+      "type": "upgrade",
+      "label": "analyst upgrade / price-target raise",
+      "date": "2026-12-15",
+      "source": "fiscal.ai",
+      "headline": "Bernstein Upgrades BellRing Brands to Outperform From Market Perform, Price Target is $23",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/bellring-brands-inc-von-bernstein-zum-kaufen-aufgeruestet-ce7850ded08ef521"
+     }
+    ],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-12-15",
+     "publishedAt": "2026-12-15T14:34:46Z",
+     "source": "fiscal.ai",
+     "headline": "Bernstein Upgrades BellRing Brands to Outperform From Market Perform, Price Target is $23",
+     "url": "https://de.marketscreener.com/boerse-nachrichten/bellring-brands-inc-von-bernstein-zum-kaufen-aufgeruestet-ce7850ded08ef521"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.5,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-15"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 18,
+   "ticker": "ESLT",
+   "company": "Elbit Systems Ltd. Ordinary Shares",
+   "sector": "Aerospace & Defense",
+   "score": 70,
+   "coveragePct": 95,
+   "lastClose": 818.07,
+   "stats": {
+    "ret1": 2.21,
+    "ret5": 10.64,
+    "ret21": 15.77,
+    "rsi14": 69.5,
+    "rvol": 1.24,
+    "atrPct": 2.97,
+    "relStrength63": 19.51,
+    "pctFromHigh52": -19.49,
+    "trend": "mixed"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 21.6,
+     "componentScore": 82.2,
+     "weightPct": 26.3,
+     "text": "Up +10.6% over 5 sessions and +15.8% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 11.2,
+     "componentScore": 70.7,
+     "weightPct": 15.8,
+     "text": "Last session volume 1.24× its 20-day average"
+    },
+    {
+     "factor": "attention",
+     "points": 10.9,
+     "componentScore": 69.2,
+     "weightPct": 15.8,
+     "text": "1 article in the last 3 days (1.29× its prior pace)"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 69.5"
+    },
+    {
+     "factor": "catalysts",
+     "points": 6.3,
+     "componentScore": 60,
+     "weightPct": 10.5,
+     "text": "1 catalyst-type headline"
+    },
+    {
+     "factor": "trend",
+     "points": 5.3,
+     "componentScore": 50,
+     "weightPct": 10.5,
+     "text": "Price above its 20-day average (trend structure: mixed)"
+    },
+    {
+     "factor": "relStrength",
+     "points": 4.2,
+     "componentScore": 39.9,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 19.5 points over 63 sessions"
+    }
+   ],
+   "topDrivers": [
+    "Up +10.6% over 5 sessions and +15.8% over 21 sessions",
+    "Last session volume 1.24× its 20-day average",
+    "1 article in the last 3 days (1.29× its prior pace)"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [
+     {
+      "type": "contract",
+      "label": "contract or partnership win",
+      "date": "2026-12-14",
+      "source": "fiscal.ai",
+      "headline": "Elbit Systems Awarded Approximately $500 Million Contract by the Israel Ministry of Defense",
+      "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/"
+     }
+    ],
+    "cautions": [],
+    "none": false,
+    "noneText": null
+   },
+   "headlines": [
+    {
+     "date": "2026-12-14",
+     "publishedAt": "2026-12-14T12:01:31Z",
+     "source": "fiscal.ai",
+     "headline": "Elbit Systems Awarded Approximately $500 Million Contract by the Israel Ministry of Defense",
+     "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/"
+    }
+   ],
+   "news": {
+    "recentCount": 1,
+    "surge": 1.29,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-15"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 19,
+   "ticker": "PRAX",
+   "company": "Praxis Precision Medicines, Inc.",
+   "sector": "Biotechnology",
+   "score": 69.1,
+   "coveragePct": 100,
+   "lastClose": 388.65,
+   "stats": {
+    "ret1": 7.04,
+    "ret5": 4.76,
+    "ret21": 18.44,
+    "rsi14": 61.2,
+    "rvol": 1.18,
+    "atrPct": 5.74,
+    "relStrength63": 34.46,
+    "pctFromHigh52": -4.92,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 18.4,
+     "componentScore": 73.6,
+     "weightPct": 25,
+     "text": "Up +4.8% over 5 sessions and +18.4% over 21 sessions"
+    },
+    {
+     "factor": "rsi",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "RSI(14) 61.2"
+    },
+    {
+     "factor": "trend",
+     "points": 10,
+     "componentScore": 100,
+     "weightPct": 10,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relVolume",
+     "points": 9.4,
+     "componentScore": 62.5,
+     "weightPct": 15,
+     "text": "Last session volume 1.18× its 20-day average"
+    },
+    {
+     "factor": "relStrength",
+     "points": 7.2,
+     "componentScore": 71.6,
+     "weightPct": 10,
+     "text": "Outperformed SPY by 34.5 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5,
+     "componentScore": 50,
+     "weightPct": 10,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "options",
+     "points": 5,
+     "componentScore": 100,
+     "weightPct": 5,
+     "text": "Prior-session call volume 24.86× put volume (unusual call activity)"
+    },
+    {
+     "factor": "attention",
+     "points": 4.1,
+     "componentScore": 27.4,
+     "weightPct": 15,
+     "text": "0 articles in the last 3 days (0.8× its prior pace)"
+    }
+   ],
+   "topDrivers": [
+    "Up +4.8% over 5 sessions and +18.4% over 21 sessions",
+    "RSI(14) 61.2",
+    "Price above its 20-, 50- and 200-day averages, stacked in order"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [],
+   "news": {
+    "recentCount": 0,
+    "surge": 0.8,
+    "windowDays": 3
+   },
+   "options": {
+    "available": true,
+    "sessionDate": "2026-12-15",
+    "callVolume": 4774,
+    "putVolume": 192,
+    "callPutRatio": 24.86,
+    "callVolToOI": 1.14,
+    "putVolToOI": 0.03,
+    "openInterestAvailable": true,
+    "unusual": "calls"
+   },
+   "mostActive": false
+  },
+  {
+   "rank": 20,
+   "ticker": "ALKS",
+   "company": "Alkermes plc Ordinary Shares",
+   "sector": "Biotechnology",
+   "score": 68.4,
+   "coveragePct": 95,
+   "lastClose": 53.39,
+   "stats": {
+    "ret1": 0.09,
+    "ret5": 5.85,
+    "ret21": 13.52,
+    "rsi14": 63.4,
+    "rvol": 1.79,
+    "atrPct": 3.73,
+    "relStrength63": 24.57,
+    "pctFromHigh52": -4.1,
+    "trend": "bull"
+   },
+   "drivers": [
+    {
+     "factor": "priceMomentum",
+     "points": 18.1,
+     "componentScore": 68.8,
+     "weightPct": 26.3,
+     "text": "Up +5.8% over 5 sessions and +13.5% over 21 sessions"
+    },
+    {
+     "factor": "relVolume",
+     "points": 14,
+     "componentScore": 88.9,
+     "weightPct": 15.8,
+     "text": "Last session volume 1.79× its 20-day average"
+    },
+    {
+     "factor": "rsi",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "RSI(14) 63.4"
+    },
+    {
+     "factor": "trend",
+     "points": 10.5,
+     "componentScore": 100,
+     "weightPct": 10.5,
+     "text": "Price above its 20-, 50- and 200-day averages, stacked in order"
+    },
+    {
+     "factor": "relStrength",
+     "points": 5.7,
+     "componentScore": 54.3,
+     "weightPct": 10.5,
+     "text": "Outperformed SPY by 24.6 points over 63 sessions"
+    },
+    {
+     "factor": "catalysts",
+     "points": 5.3,
+     "componentScore": 50,
+     "weightPct": 10.5,
+     "text": "No verified catalyst"
+    },
+    {
+     "factor": "attention",
+     "points": 4.3,
+     "componentScore": 27.4,
+     "weightPct": 15.8,
+     "text": "0 articles in the last 3 days (0.71× its prior pace)"
+    }
+   ],
+   "topDrivers": [
+    "Up +5.8% over 5 sessions and +13.5% over 21 sessions",
+    "Last session volume 1.79× its 20-day average",
+    "RSI(14) 63.4"
+   ],
+   "catalysts": {
+    "confirmed": [],
+    "reported": [],
+    "cautions": [],
+    "none": true,
+    "noneText": "No verified catalyst: no earnings date in the next 14 days and no catalyst-type headline in the last 3 days."
+   },
+   "headlines": [],
+   "news": {
+    "recentCount": 0,
+    "surge": 0.71,
+    "windowDays": 3
+   },
+   "options": {
+    "available": false,
+    "reason": "prior-session option volume below 2000 contracts",
+    "sessionDate": "2026-12-15"
+   },
+   "mostActive": false
+  }
+ ],
+ "status": "published",
+ "publishedAt": "2026-12-16T05:17:14.065Z",
+ "visibleFrom": "2026-12-16T13:30:00.000Z",
+ "listHash": "cbc185d8e21101d7"
+}
